@@ -1,4 +1,3 @@
-## Примесь `mixin/recaptcha.twig`
 Подключает JavaScript библиотеку [reCAPTCHA](https://www.google.com/recaptcha/intro/v3.html) от Google.
 
 ### Параметры в настройках
