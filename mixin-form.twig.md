@@ -12,6 +12,7 @@
     'type': 'text',
     'name': 'my-field-name',
     'args': {
+        'method': 'post',
         'style': 'color: red;',
         'class': ['d-block', 'p-3'],
         'data': {
@@ -32,7 +33,9 @@
     }
 } %}
 ```
-Примесь работает с любым типом HTML5 полей `input`, `textarea`, `select`. 
+Примесь работает с любым типом HTML5 полей `input`, `textarea`, `select`.
+
+Так же полученное, в ходе использования, поле будет получать значение из текущих POST или GET параметров, а также получать класс `has-error` в случае если поле заполнено с ошибкой.
 
 ### SRC
 [/src/Template/mixin/form.twig](https://github.com/0x12f/platform/blob/master/src/Template/mixin/form.twig)
