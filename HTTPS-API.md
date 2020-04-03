@@ -1,3 +1,44 @@
+## Категории каталога
+
+Получения списка категорий продуктов в каталоге
+
+```bash
+curl -X GET \
+-H "Accept: application/json" \
+"http://domain.com/api/catalog/category?status=work&order[field1]=desc&limit=10"
+```
+
+|Параметр|Тип|Описание|
+|--- |--- |--- |
+|uuid|UUID[]|Идентификатор категории|
+|parent|UUID[]|Идентификатор родительской категории|
+|status|string|Статус категории (work - Активный, delete - Удаленный)|
+|address|string|Адрес категории|
+|external_id|mixed|Внешний идентификатор категории|
+|order[]|mixed|Сортировка по указанным полям|
+|limit|integer|Количество строк результатов|
+|offset|integer|Отступ строк от начала|
+
+## Продукты каталога
+
+Получение списка продуктов
+
+```bash
+curl -X GET \
+-H "Accept: application/json" \
+"http://domain.com/api/catalog/product?order[field1]=desc&limit=10"
+```
+
+|Параметр|Тип|Описание|
+|--- |--- |--- |
+|uuid|UUID[]|Идентификатор публикации|
+|category|UUID[]|Идентификатор категории|
+|status|string|Статус категории (work - Активный, delete - Удаленный)|
+|address|string|Адрес публикации|
+|order[]|mixed|Сортировка по указанным полям|
+|limit|integer|Количество строк результатов|
+|offset|integer|Отступ строк от начала|
+
 ## Файлы
 
 Получения списка файлов
