@@ -9,7 +9,7 @@
     'message': 'Сообщение',
     'prefix': 'Перед полем',
     'postfix': 'После поля',
-    'type': 'text',
+    'type': '',
     'name': 'my-field-name',
     'args': {
         'method': 'post',
