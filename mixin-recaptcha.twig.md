@@ -1,7 +1,7 @@
 ## Примесь `mixin/recaptcha.twig`
 Подключает JavaScript библиотеку [reCAPTCHA](https://www.google.com/recaptcha/intro/v3.html) от Google.
 
-### Параметры
+### Параметры в настройках
 - `integration_recaptcha` - включает выключат проверку reCAPTCHA
 - `integration_recaptcha_public` - публичный ключ
 - `integration_recaptcha_private` - приватный ключ
