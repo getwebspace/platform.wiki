@@ -14,6 +14,7 @@ curl -X GET \
 "http://domain.com/api/catalog/category?status=work&order[field1]=desc&limit=10"
 ```
 
+### Параметры запроса
 |Параметр|Тип|Описание|
 |--- |--- |--- |
 |uuid|UUID[]|Идентификатор категории|
@@ -35,6 +36,7 @@ curl -X GET \
 "http://domain.com/api/catalog/product?order[field1]=desc&limit=10"
 ```
 
+### Параметры запроса
 |Параметр|Тип|Описание|
 |--- |--- |--- |
 |uuid|UUID[]|Идентификатор продукта|
