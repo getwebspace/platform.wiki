@@ -79,6 +79,9 @@
 
 ### count($obj)
 возвращает количество элементов в объекте `interface Countable`
+```twig
+{{ count([1, 2, 3]) }}
+```
 
 ### df($obj = 'now', $format = null, $timezone = 'UTC')
 форматирует дату в формат указанный в настройках системы
