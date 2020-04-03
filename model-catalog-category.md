@@ -29,5 +29,5 @@
 |removeFile(App\Domain\Entities\File $file)|Удаление файла|
 |removeFiles(array $files)|Удаление нескольких файлов|
 |clearFiles()|Удаление всех файлов|
-|getFiles($raw = false)|Получение списка файлов (raw = [true - вернет array; false - вернет Collection])|
+|getFiles($raw = false)|Получение списка файлов|
 |hasFiles()|Вернет true если есть файлы|
