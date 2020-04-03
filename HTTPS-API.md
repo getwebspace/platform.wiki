@@ -36,3 +36,23 @@ curl -X GET \
 |order[]|mixed|Сортировка по указанным полям|
 |limit|integer|Количество строк результатов|
 |offset|integer|Отступ строк от начала|
+
+## Публикации
+
+Получение списка публикаций
+
+```bash
+curl -X GET \
+-H "Accept: application/json" \
+"http://domain.com/api/publication?order[date]=desc&limit=10"
+```
+
+### Параметры запроса
+|Параметр|Тип|Описание|
+|--- |--- |--- |
+|uuid|UUID[]|Идентификатор публикации|
+|category|UUID[]|Идентификатор категории публикаций|
+|address|string|Адрес публикации|
+|order[]|mixed|Сортировка по указанным полям|
+|limit|integer|Количество строк результатов|
+|offset|integer|Отступ строк от начала|
