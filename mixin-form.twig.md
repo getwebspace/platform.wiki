@@ -1,4 +1,3 @@
-## Примесь `mixin/form.twig`
 Генерирует Bootstrap совместимый блок `<div data-input class="checkbox|radio|form-group" ...`
 
 ### Использование
