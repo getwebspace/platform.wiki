@@ -50,19 +50,19 @@
 2. `integration[recaptcha_public]` -> `integration_recaptcha_public`
 
 ### count($obj)
-возвращает количество элементов в объекте interface Countable
+возвращает количество элементов в объекте `interface Countable`
 
 ### df($obj = 'now', $format = null, $timezone = 'UTC')
 форматирует дату в формат указанный в настройках системы
 
 ### collect(array $array = [])
-возвращает коллекцию (src)
+возвращает коллекцию ([src](https://github.com/alksily/entity/blob/master/src/Collection.php#L39))
 
 ### path_for($name, $data = [], $queryParams = [])
-возвращает путь для Route
+возвращает путь для `Route`
 
 ### full_url_for($name, $data = [], $queryParams = [])
-метод похож на path_for
+метод схож с path_for
 
 ### base_url()
 возвращает хост
@@ -74,7 +74,7 @@
 возвращает текущий путь
 
 ### form($type, $name, $args = [])
-возвращает элемент формы (src)
+возвращает элемент формы ([src](https://github.com/alksily/support/blob/master/src/Form.php#L31))
 
 ### non_page_path()
 возвращает текущий путь страницы без указания номера pagination
