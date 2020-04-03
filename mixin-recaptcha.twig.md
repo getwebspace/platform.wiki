@@ -12,3 +12,6 @@
 
 ### Пассивный обработчик форм
 Добавьте тегу `form` атрибут `data-grecaptcha` и при событии `submit` будет получен токен reCAPTCHA, который будет добавлен как `input` в форму и событие `submit` будет брошено снова.
+
+### SRC
+[/src/Template/mixin/recaptcha.twig](https://github.com/0x12f/platform/blob/master/src/Template/mixin/recaptcha.twig)
