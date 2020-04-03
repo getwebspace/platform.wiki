@@ -29,12 +29,15 @@
 ```
 
 **cart.columns.attr**
+
 Варианты значения: `title`, `thumb`, `decrement`, `increment`, `quantity`, `price`, `total`, `remove`
 
 ### cart.style
+
 Таблица корзины может быть сгенерирована на основе `table` или `div` блоков, в зависимости от нужд.
 
 ### selectors
+
 Список селекторов по-умолчанию, значения можно изменить на удобные.
 ```js
 selectors: {
