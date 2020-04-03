@@ -1,3 +1,53 @@
+##### Содержание  
+[Подготовка сервера](#prepare)  
+[Выделение](#installing)  
+
+<a name="prepare"><h2>Подготовка сервера</h2></a>
+
+1. Обновите существующий список пакетов:
+```bash
+apt update
+```
+
+2. Установите несколько необходимых пакетов:
+```bash
+apt install apt-transport-https ca-certificates curl gnupg-agent software-properties-common
+```
+
+3. Добавьте ключ GPG для официального репозитория Docker в вашу систему:
+
+**Debian**
+```bash
+curl -fsSL https://download.docker.com/linux/debian/gpg | sudo apt-key add -
+```
+**Ubuntu**
+```bash
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+```
+
+4. Добавьте репозиторий Docker в источники APT:
+
+**Debian**
+```bash
+add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/debian $(lsb_release -cs) stable"
+```
+**Ubuntu**
+```bash
+add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+```
+
+5. Еще раз обновите базу данных пакетов:
+```bash
+apt update
+```
+
+6. Установите Docker и Docker Compose:
+```bash
+apt install docker-ce docker-ce-cli docker-compose
+```
+
+<a name="installing"><h2>Установка WebSpace Engine</h2></a>
+
 1. Cклонируйте репозиторий-шаблон:
 ```bash
 git clone https://github.com/0x12f/platform-template.git mysite
