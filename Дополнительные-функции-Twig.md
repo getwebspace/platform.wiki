@@ -95,7 +95,7 @@
 ### task($limit = 30)
 возвращает список фоновых задач
 
-### notification($user = null, $limit = 30)
+### notification($$user_uuid = null, $limit = 30)
 возвращает список уведомлений
 
 ### pushstream_channel($user_uuid)
