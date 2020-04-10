@@ -93,6 +93,7 @@ $(window).on('event:catalog:ready', (data, cart, window_catalog) => { ... });
             <a href="#" data-catalog-product-add>В корзину</a>
             
             <div style="display: none;">
+                <span data-catalog-product-attr="uuid">1</span>
                 <span data-catalog-product-attr="url">/catalog/example/product</span>
                 <span data-catalog-product-attr="title">Товар 1</span>
                 <span data-catalog-product-attr="price">300.00</span>
@@ -107,6 +108,7 @@ $(window).on('event:catalog:ready', (data, cart, window_catalog) => { ... });
             <a href="#" data-catalog-product-add>В корзину</a>
             
             <div style="display: none;">
+                <span data-catalog-product-attr="uuid">2</span>
                 <span data-catalog-product-attr="url">/catalog/example/other-product</span>
                 <span data-catalog-product-attr="title">Товар 2</span>
                 <span data-catalog-product-attr="price">250.00</span>
