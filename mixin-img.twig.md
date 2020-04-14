@@ -13,6 +13,7 @@
 ```
 
 #### JavaScript
+В главном шаблоне подключить файл
 ```twig
 {% include 'mixin/img-script.twig' %}
 ```
