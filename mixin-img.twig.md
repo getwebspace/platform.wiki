@@ -1,6 +1,7 @@
 Ленивая загрузка изображений (Lazy Load)
 
 ### Применение
+Все аргументы, кроме `src` - опционально
 ```twig
 {% include 'mixin/img.twig' with {
     'src': 'https://example.com/img/my-pic.jpg',
