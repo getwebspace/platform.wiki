@@ -1,5 +1,6 @@
 ##### Содержание  
 [Подготовка сервера](#prepare)  
+[Переменные окружения](#env)  
 [Установка движка](#installing)  
 
 <a name="prepare"><h2>Подготовка сервера</h2></a>
@@ -45,6 +46,14 @@ apt update
 ```bash
 apt install docker-ce docker-ce-cli docker-compose
 ```
+
+<a name="env"><h2>Переменные окружения</h2></a>
+`DEBUG` - режим отладки;  
+`SALT` - секретная комбинация для безопасности;  
+`SIMPLE_ORDER_SERIAL` - упрощенный идентификатор заказа;  
+`SIMPLE_PHONE_CHECK` - упрощенная проверка телефона;  
+`DATABASE` - DSN для подключения к базе данных;  
+`SENTRY` - DSN для [Sentry.io](https://sentry.io);  
 
 <a name="installing"><h2>Установка движка</h2></a>
 
