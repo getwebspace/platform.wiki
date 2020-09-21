@@ -1,1 +1,1 @@
-#### Документация в процессе наполнения и обновления в соответствии с версией за октябрь'20.
+Documentation in the process of filling and updating in accordance with the October'20 version.
