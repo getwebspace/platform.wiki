@@ -1,26 +1,26 @@
-##### Содержание  
-[Требования к серверу (Docker)](#spec-docker)  
-[Требования к серверу (Manual)](#spec-manual)  
-[Облачные сервера](#server-recommendation) 
+##### Table of Contents  
+[Server Requirements (Docker)](#spec-docker)  
+[Server Requirements (Manual)](#spec-manual)  
+[Cloud servers](#server-recommendation) 
 
-<a name="spec-docker"><h2>Требования к серверу (Docker)</h2></a>
+<a name="spec-docker"><h2>Server Requirements (Docker)</h2></a>
 
 * Linux: Ubuntu/Debian
 * RAM: 512MB
 * HDD: 10GB
 * Docker: +
 
-<a name="spec-manual"><h2>Требования к серверу (Manual)</h2></a>
+<a name="spec-manual"><h2>Server Requirements (Manual)</h2></a>
 
 * Web-server: Nginx + Push Stream Module
 * PHP: v7.4 + zip + opcache + gd + imagick + gettext + mbstring
-* Database: любая PDO-совместимая (по-умолчанию: SQLite)
+* Database: any PDO-compliant (default: SQLite)
 * Composer: +
 * Redis: +
 
-Детальную настройку можно подсмотреть в файле [Dockerfile](https://github.com/0x12f/docker-service/blob/master/Dockerfile) контейнера.
+The detailed setting can be seen in the file [Dockerfile](https://github.com/0x12f/docker-service/blob/master/Dockerfile) container.
 
-<a name="server-recommendation"><h2>Облачные сервера</h2></a>
+<a name="server-recommendation"><h2>Cloud servers</h2></a>
 
 |        #        |                  vscale                 |                                                           digitalocean                                                           |
 |:---------------:|:---------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------:|
