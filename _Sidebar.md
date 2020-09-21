@@ -1,8 +1,8 @@
 ### WebSpace Engine
 
-[[Главная|Home]]
+[[Hone|Home]]
 
-[[Особенности|Особенности]]
+[[Features|Features]]
 
 [[Возможности|Возможности]]
 
