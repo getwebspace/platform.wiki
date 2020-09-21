@@ -30,7 +30,7 @@
 ***
 **Сервер**
 
-[[Требования к серверу|Требования-к-серверу]]
+[[Server Requirements|Server-Requirements]]
 
 [[Установка (Docker)|Установка-(Docker)]]
 
