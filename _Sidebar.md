@@ -4,9 +4,9 @@
 
 [[Features|Features]]
 
-[[Возможности|Возможности]]
+[[Opportunities | Opportunities]]
 
-[[Плагины|Плагины]]
+[[Plugins|Plugins]]
 
 ***
 **Панель администратора**
