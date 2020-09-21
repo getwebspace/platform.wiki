@@ -1,5 +1,5 @@
-**WebSpace Engine** - это бесплатный многопользовательский движок для сайта с открытым исходным кодом, обладающий большими функциональными возможностями.
+**WebSpace Engine** - is a free open source multi-user site engine with great functionality.
 
-### Демо версия:
-[Главная страница](https://demo.site.0x12f.com)  
-[Панель управления](https://demo.site.0x12f.com/cup) (_логин и пароль: demo_)
+### Demo version:
+[Home page](https://demo.site.0x12f.com)  
+[Control Panel](https://demo.site.0x12f.com/cup) (_login and password: `demo`_)
