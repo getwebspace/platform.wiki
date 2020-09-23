@@ -32,7 +32,7 @@
 
 [[Server Requirements|Server-Requirements]]
 
-[[Установка (Docker)|Установка-(Docker)]]
+[[Installation (Docker)|Installation-(Docker)]]
 
 [[Обновление (Docker)|Обновление-(Docker)]]
 
