@@ -34,7 +34,7 @@
 
 [[Installation (Docker)|Installation-(Docker)]]
 
-[[Обновление (Docker)|Обновление-(Docker)]]
+[[Update (Docker)|Update-(Docker)]]
 
 ***
 **Разработчикам**
