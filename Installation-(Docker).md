@@ -85,5 +85,5 @@ docker run --detach \
 Or modify the `docker-compose.yml` file to suit your needs.
 
 4. Initialize the database and create a user with administrator rights:
-Open your website address in the browser (eg. `https://example.com/cup/system`)
-
+ - Open the system page of the site in a browser (eg. `https://example.com/cup/system`);
+ - Enter your user details and take action.
