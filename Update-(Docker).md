@@ -12,12 +12,6 @@ chmod -R 0666 resource chmod -R 0666 theme chmod -R 0777 var
 
 4. Include container
 
-5. Update the database schema:
-```bash
-docker-compose run platform vendor/bin/doctrine orm:schema-tool:update --force
-```
-
-6. Check the write permissions for the database file:
-```bash
-chmod 0777 var/database.sqlite
-```
+5. Update the database:
+ - Open the system page of the site in a browser (eg. `https://example.com/cup/system`);
+ - Check your user details and take action.
