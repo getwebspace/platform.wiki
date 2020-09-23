@@ -1,6 +1,6 @@
 ### WebSpace Engine
 
-[[Hone|Home]]
+[[Home|Home]]
 
 [[Features|Features]]
 
