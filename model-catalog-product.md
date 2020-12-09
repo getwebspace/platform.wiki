@@ -15,7 +15,7 @@
 |priceFirst|Float|Cебестоимость товара|
 |priceWholesale|Float|Оптовая стоимость товара|
 |volume|Float|Габариты товара|
-|volume|String|Размерность габаритов товара|
+|unit|String|Размерность габаритов товара|
 |stock|Float|Количество товара на складе|
 |field1|String|Индивидуальное поле 1|
 |field2|String|Индивидуальное поле 2|
