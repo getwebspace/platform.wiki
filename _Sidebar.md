@@ -37,9 +37,9 @@
 [[Update (Docker)|Update-(Docker)]]
 
 ***
-**Разработчикам**
+**For developers**
 
-[[Шаблон|Шаблон]]
+[[Template| Template]]
 
 [[Структура|Структура]]
 
