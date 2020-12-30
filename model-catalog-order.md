@@ -3,19 +3,20 @@
 ### Поля
 |Поле|Тип|Описание|
 |--- |--- |--- |
-|uuid *|Uuid(36)|Уникальный идентификатор|
-|serial|String(7)|Уникальный идентификатор заказа|
-|user_uuid|Uuid(36)|Идентификатор пользователя получателя|
-|delivery|array[client,address]|Параметры доставки|
-|shipping|DateTime|Дата доставки|
-|comment|String(500)|Комментарий к заказу|
-|phone|String(50)|Телефон клиента|
-|email|String(50)|Телефон клиента|
-|list|array|Список товаров в заказе|
-|status|CatalogOrderStatusType|Статус заказа|
-|date|DateTime|Дата создания|
-|external_id|String|Внешний идентификатор заказа|
-|export|String|Метка отвечающая за происхождение заказа|
+|uuid *|Uuid(36)|UUID|
+|serial|String(7)|Unique ID of order|
+|user_uuid|Uuid(36)|UUID of client user|
+|delivery|array[client,address]|Delivery params|
+|shipping|DateTime|Date of delivery|
+|comment|String(500)|Order comment|
+|phone|String(50)|Client phone|
+|email|String(50)|Client email|
+|list|array|List of product in order|
+|status|CatalogOrderStatusType|Order status|
+|date|DateTime|Date of creation order|
+|external_id|String|External unique order ID|
+|export|String|System field|
+|system|String|System field|
 
 ### Методы
 -
