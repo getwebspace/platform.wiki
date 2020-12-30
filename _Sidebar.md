@@ -39,9 +39,9 @@
 ***
 **For developers**
 
-[[Template| Template]]
+[[Template|Template]]
 
-[[Структура|Структура]]
+[[Structure|Structure]]
 
 [[HTTPS API|HTTPS-API]]
 
