@@ -1,1 +1,1 @@
-Documentation in the process of filling and updating in accordance with the October'20 version.
+Documentation in the process of filling and updating in accordance with the latest version.
