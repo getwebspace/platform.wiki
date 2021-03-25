@@ -43,4 +43,4 @@
 
 [[HTTPS API|HTTPS-API]]
 
-[[Плагин API|Плагин-API]]
+[[Plugin API|Plugin-API]]
