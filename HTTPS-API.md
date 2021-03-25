@@ -1,107 +1,30 @@
-[Категории каталога](#catalog)  
-[Продукты каталога](#catalog-products)  
-[Файлы](#files)  
-[Категории публикаций](#publications-category)  
-[Публикации](#publications)   
-
-<a name="catalog"><h2>Категории каталога</h2></a>
-
-Получения списка категорий продуктов в каталоге
+### Getting data from API
 
 ```bash
 curl -X GET \
 -H "Accept: application/json" \
-"http://domain.com/api/catalog/category?status=work&order[field1]=desc&limit=10"
+"http://domain.com/api/[..entity..]"
 ```
 
-### Параметры запроса
-|Параметр|Тип|Описание|
-|--- |--- |--- |
-|uuid|UUID[]|Идентификатор категории|
-|parent|UUID[]|Идентификатор родительской категории|
-|status|string|Статус категории (work - Активный, delete - Удаленный)|
-|address|string|Адрес категории|
-|external_id|mixed|Внешний идентификатор категории|
-|order[]|mixed|Сортировка по указанным полям|
-|limit|integer|Количество строк результатов|
-|offset|integer|Отступ строк от начала|
+#### Request parameters
+Where `[..entity..]` may one of:  
+`catalog/category`, `catalog/product`, `catalog/order`, `file`, `guestbook`, `page`, `publication`, `publication/category`, `user`, `user/group`
 
-<a name="catalog-products"><h2>Продукты каталога</h2></a>
+In addition, you can pass request parameters in the GET string, such as:
+`order`, `limit`, `offset`, and others specific to a particular entity.
 
-Получение списка продуктов
+### Request one
 
 ```bash
 curl -X GET \
 -H "Accept: application/json" \
-"http://domain.com/api/catalog/product?order[field1]=desc&limit=10"
+"http://domain.com/api/publication?address=blog/news-1"
 ```
 
-### Параметры запроса
-|Параметр|Тип|Описание|
-|--- |--- |--- |
-|uuid|UUID[]|Идентификатор продукта|
-|category|UUID[]|Идентификатор категории|
-|status|string|Статус категории (work - Активный, delete - Удаленный)|
-|address|string|Адрес публикации|
-|order[]|mixed|Сортировка по указанным полям|
-|limit|integer|Количество строк результатов|
-|offset|integer|Отступ строк от начала|
-
-<a name="files"><h2>Файлы</h2></a>
-
-Получения списка файлов
+### Request list
 
 ```bash
 curl -X GET \
 -H "Accept: application/json" \
-"http://domain.com/api/files?limit=10"
+"http://domain.com/api/publication?limit=100"
 ```
-
-### Параметры запроса
-|Параметр|Тип|Описание|
-|--- |--- |--- |
-|uuid|UUID[]|Идентификатор файла|
-|ext|string[]|Расширение файла|
-|order[]|mixed|Сортировка по указанным полям|
-|limit|integer|Количество строк результатов|
-|offset|integer|Отступ строк от начала|
-
-<a name="publications-category"><h2>Категории публикаций</h2></a>
-
-Получение списка категорий публикаций
-
-```bash
-curl -X GET \
--H "Accept: application/json" \
-"http://domain.com/api/publication/category?limit=10"
-```
-
-### Параметры запроса
-|Параметр|Тип|Описание|
-|--- |--- |--- |
-|uuid|UUID[]|Идентификатор категории|
-|parent|UUID[]|Идентификатор родительской категории|
-|address|string|Адрес категории публикаций|
-|order[]|mixed|Сортировка по указанным полям|
-|limit|integer|Количество строк результатов|
-|offset|integer|Отступ строк от начала|
-
-<a name="publications"><h2>Публикации</h2></a>
-
-Получение списка публикаций
-
-```bash
-curl -X GET \
--H "Accept: application/json" \
-"http://domain.com/api/publication?order[date]=desc&limit=10"
-```
-
-### Параметры запроса
-|Параметр|Тип|Описание|
-|--- |--- |--- |
-|uuid|UUID[]|Идентификатор публикации|
-|category|UUID[]|Идентификатор категории публикаций|
-|address|string|Адрес публикации|
-|order[]|mixed|Сортировка по указанным полям|
-|limit|integer|Количество строк результатов|
-|offset|integer|Отступ строк от начала|
