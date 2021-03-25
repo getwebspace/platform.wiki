@@ -20,3 +20,8 @@ Link [platform-plugin-clearcache](https://github.com/0x12f/platform-plugin-clear
 The plugin implements the functionality of integration with the merchant and warehouse accounting system
 
 Link [platform-plugin-tm](https://github.com/0x12f/platform-plugin-tm)
+
+### Commerce ML
+The plugin implements the functionality of integration with 1C through the Commerce ML 3 protocol.
+
+Link [platform-plugin-cml](https://github.com/0x12f/platform-plugin-cml)
