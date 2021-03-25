@@ -41,8 +41,6 @@
 
 [[Template|Template]]
 
-[[Structure|Structure]]
-
 [[HTTPS API|HTTPS-API]]
 
 [[Плагин API|Плагин-API]]
