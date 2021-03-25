@@ -57,5 +57,63 @@ curl -X GET \
 ```bash
 curl -X GET \
 -H "Accept: application/json" \
-"http://domain.com/api/publication?limit=100"
+"http://domain.com/api/file?limit=5"
+```
+
+```json
+{
+    "status": 200,
+    "params": {
+        "order": [],
+        "limit": "5",
+        "offset": 0
+    },
+    "data": [
+        {
+            "name": "leo_pride_2000481002481_images_9395573817.jpg",
+            "size": 30285,
+            "path": {
+                "full": "\/uploads\/5de64c429f320\/leo_pride_2000481002481_images_9395573817.jpg",
+                "middle": "\/uploads\/5de64c429f320\/middle\/leo_pride_2000481002481_images_9395573817.jpg",
+                "small": "\/uploads\/5de64c429f320\/small\/leo_pride_2000481002481_images_9395573817.jpg"
+            }
+        },
+        {
+            "name": "leo_pride_2000481002481_images_9395571353.jpg",
+            "size": 27478,
+            "path": {
+                "full": "\/uploads\/5de64c4285c50\/leo_pride_2000481002481_images_9395571353.jpg",
+                "middle": "\/uploads\/5de64c4285c50\/middle\/leo_pride_2000481002481_images_9395571353.jpg",
+                "small": "\/uploads\/5de64c4285c50\/small\/leo_pride_2000481002481_images_9395571353.jpg"
+            }
+        },
+        {
+            "name": "riccardo_roz6205086399_images_11320272762.jpg",
+            "size": 64364,
+            "path": {
+                "full": "\/uploads\/5de8d58072611\/riccardo_roz6205086399_images_11320272762.jpg",
+                "middle": "\/uploads\/5de8d58072611\/middle\/riccardo_roz6205086399_images_11320272762.jpg",
+                "small": "\/uploads\/5de8d58072611\/small\/riccardo_roz6205086399_images_11320272762.jpg"
+            }
+        },
+        {
+            "name": "fashionup_2100000122295_images_14553220161.jpg",
+            "size": 56691,
+            "path": {
+                "full": "\/uploads\/5de64cee1b580\/fashionup_2100000122295_images_14553220161.jpg",
+                "middle": "\/uploads\/5de64cee1b580\/middle\/fashionup_2100000122295_images_14553220161.jpg",
+                "small": "\/uploads\/5de64cee1b580\/small\/fashionup_2100000122295_images_14553220161.jpg"
+            }
+        },
+        {
+            "name": "mila_nova_mila2000000018331_images_13739275273.jpg",
+            "size": 21885,
+            "path": {
+                "full": "\/uploads\/5de56c8e663fc\/mila_nova_mila2000000018331_images_13739275273.jpg",
+                "middle": "\/uploads\/5de56c8e663fc\/middle\/mila_nova_mila2000000018331_images_13739275273.jpg",
+                "small": "\/uploads\/5de56c8e663fc\/small\/mila_nova_mila2000000018331_images_13739275273.jpg"
+            }
+        }
+    ]
+}
 ```
