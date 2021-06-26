@@ -50,7 +50,6 @@ apt install docker-ce docker-ce-cli docker-compose
 <a name="env"><h2>Environment variables</h2></a>
 `DEBUG` - debug mode;  
 `SALT` - secret combination for security;  
-`SIMPLE_ORDER_SERIAL` - simplified order identifier;  
 `SIMPLE_PHONE_CHECK` - simplified phone check;  
 `DATABASE` - DSN connecting to the database;
 
