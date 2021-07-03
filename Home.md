@@ -1,5 +1,5 @@
 **WebSpace Engine** - is a free open source multi-user site engine with great functionality.
 
 ### Demo version:
-[Home page](https://demo.cms.0x12f.com)  
-[Control Panel](https://demo.cms.0x12f.com/cup) (_login and password: `demo`_)
+[Home page](http://demo.getwebspace.org)  
+[Control Panel](http://demo.getwebspace.org/cup) (_login and password: `demo`_)
