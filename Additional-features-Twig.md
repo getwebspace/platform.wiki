@@ -36,16 +36,16 @@ returns a list of product categories
 ### catalog_category_parents(\App\Domain\Entities\Catalog\Category $category = null)
 returns a list of parent categories for the selected category
 
-### catalog_products($unique, $order = [], $limit = 10, $offset = null)
-getting a list of products (searches by category_uuid, external_id)
+### catalog_products(array $criteria = [], $order = [], $limit = 10, $offset = null)
+getting a list of products by criteria
 ```twig
-{% set products = catalog_products('CATEGORY_UUID_HERE') %}
+{% set products = catalog_products({'category': 'CATEGORY_UUID_HERE'}) %}
 ```
 
-### catalog_product($unique = null, $order = [], $limit = 10, $offset = null)
-returns a product or a list of products (searches by uuid, external_id, address)
+### catalog_product(array $criteria = [], $order = [], $limit = 10, $offset = null)
+returns a product or a list of products by criteria
 ```twig
-{% set product = catalog_product('PRODUCT_UUID_HERE') %}
+{% set product = catalog_product({'uuid': 'PRODUCT_UUID_HERE'}) %}
 ```
 
 ### catalog_product_view(\Ramsey\Uuid\UuidInterface $uuid = null, $limit = 10)
