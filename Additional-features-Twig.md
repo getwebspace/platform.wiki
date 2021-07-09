@@ -14,8 +14,8 @@ getting a list of post categories (unique - uuid of the parent category)
 {% set childs = publication_category('UUID_HERE') %}
 ```
 
-### publication($data = null, $order = [], $limit = 10, $offset = null)
-getting a list of publications (searches by uuid, address and category)
+### publication(array $criteria = [], $order = [], $limit = 10, $offset = null)
+getting a list of publications by criteria
 ```twig
 {% set list = publication({address: 'news'}) %}
 ```
