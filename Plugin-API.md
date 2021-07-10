@@ -6,7 +6,11 @@
 Plugins allow you to extend the functionality of the WSE.
 See our plugin list for example: [Plugins](Plugins)
 
-Main features of plugins:
+Static functions:
+* `setStorage(string $key, $value)` - session static storage set key-value
+* `getStorage(string $key, $default = null, ?string $namespace = null)` - session static storage get key-value + namespace (default value const NAME)
+
+Main functions of plugins:
 * `setTemplateFolder(string $path)` - set path for plugin twig templates
 * `setHandledRoute(...$name)` - set names of the controllers processed in plugin in methods `before` and `after`
 * `addTwigExtension($extension)` - add twig extension
