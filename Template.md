@@ -56,7 +56,7 @@ An example of some key features Twig:
 
 1. Create a new folder in the `/theme` directory (for example,` my-theme`);
 2. Create the main template file in the folder `/theme/my-theme/` (by default, `main.twig`);
-3. The first line is recommended to extend [layout.twig] (layout.twig):
+3. The first line is recommended to extend [layout.twig](layout.twig):
 ```twig
 {% extends 'layout.twig' %}
 ```
