@@ -75,6 +75,7 @@ docker run --detach \
 --name mysite \
 --publish 80:80 \
 --restart always \
+--volume $PWD/plugin:/var/container/plugin:ro \
 --volume $PWD/resource:/var/container/public/resource:ro \
 --volume $PWD/theme:/var/container/theme:ro \
 --volume $PWD/var:/var/container/var:rw \
