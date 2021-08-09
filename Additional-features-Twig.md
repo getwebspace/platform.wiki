@@ -8,10 +8,10 @@ returns a list of files (search by uuid)
 
 ## Publication functions
 
-### publication_category($unique = null)
-getting a list of post categories (unique - uuid of the parent category)
+### publication_category(bool $public = true)
+getting a list of publication categories (public or not)
 ```twig
-{% set childs = publication_category('UUID_HERE') %}
+{% set childs = publication_category(true) %}
 ```
 
 ### publication(array $criteria = [], $order = [], $limit = 10, $offset = null)
