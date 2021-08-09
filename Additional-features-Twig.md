@@ -17,7 +17,7 @@ getting a list of publication categories (public or not)
 ### publication(array $criteria = [], $order = [], $limit = 10, $offset = null)
 getting a list of publications by criteria
 ```twig
-{% set list = publication({address: 'news'}) %}
+{% set list = publication({category: 'uuid'}) %}
 ```
 
 ## Guestbook functions
