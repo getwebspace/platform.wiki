@@ -1,4 +1,5 @@
-Uses `OwlCarousel` and `Fancybox`
+Uses `OwlCarousel`, `Fancybox` and connect him.
+Require `jQuery`
 
 ### Params
 - `images` - collection or array with image urls
