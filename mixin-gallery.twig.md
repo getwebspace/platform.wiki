@@ -13,7 +13,7 @@ Require `jQuery`
 ```
 {% include 'mixin/gallery.twig' with {
     'owlcarousel': true,
-    'owlcarousel_opt': "{loop: true, dots: false, margin: 40,autoplay: true, nav:false, responsive: {0: {items: 1}, 768: {items: 2}, 991: {items: 3}}}",
+    'owlcarousel_opt': "{loop: true, dots: false, margin: 40, autoplay: true, nav:false, responsive: {0: {items: 1}, 768: {items: 2}, 991: {items: 3}}}",
     'fancybox': true,
     'fancybox_opt': "{buttons: ['zoom', 'share', 'slideShow', 'fullScreen', 'download', 'thumbs', 'close'], protect: true, preventCaptionOverlap: true}",
     'images': [
