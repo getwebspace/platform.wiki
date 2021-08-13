@@ -13,7 +13,7 @@ Quiz template with JavaScript on jQuery.
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             $(window).on('event:quiz:sent', () => {
-                Swal.fire('Заявка на посещение оформлена', 'Спасибо!');
+                Swal.fire('Заявка оформлена', 'Спасибо!');
             })
         });
     </script>
