@@ -165,6 +165,7 @@ Additional templates containing narrow functionality to facilitate work.
 | [img.twig](mixin-img.twig)             | Img HTML Tag Constructor (Lazy Load)         |
 | [recaptcha.twig](mixin-recaptcha.twig) | Recaptcha layer script for forms             |
 | [gallery.twig](mixin-gallery.twig)     | OwlCarousel with FancyBox gallery            |
+| [quiz.twig](mixin-quiz.twig)           | Quiz template                                |
 
 Connecting impurities:
 ```twig
