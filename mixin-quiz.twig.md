@@ -26,7 +26,7 @@ Quiz template with JavaScript on jQuery.
                 title: 'Вопрос 1',
                 description: 'Описание вопроса 1',
                 option: [
-                    {icon:  'fas fa-tools',           label: 'Вариант 1', type: 'radio', name: 'option', args: {value: '1'}},
+                    {icon:  'fas fa-tools',          label: 'Вариант 1', type: 'radio', name: 'option', args: {value: '1'}},
                     {image: '/resource/.../img.png', label: 'Вариант 2', type: 'radio', name: 'option', args: {value: '2'}},
                 ],
                 btn_back: 'Back',
