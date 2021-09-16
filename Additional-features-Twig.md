@@ -54,7 +54,7 @@ saves the item passed to the uuid argument, if null returns a list of items
 ### catalog_order(array $criteria = [], $order = [], $limit = 10, $offset = null)
 receiving order by criteria
 ```twig
-{% set order = catalog_order('ORDER_UUID_HERE') %}
+{% set order = catalog_order({'uuid': 'ORDER_UUID_HERE'}) %}
 ```
 
 ## Other functions
