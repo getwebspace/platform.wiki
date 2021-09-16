@@ -1,9 +1,9 @@
 ## File functions
 
-### files($file_uuids = [])
+### files(array $criteria = [], $order = [], $limit = 10, $offset = null)
 returns a list of files (search by uuid)
 ```twig
-{% set files = files(['UUID_1', 'UUID_2']) %}
+{% set files = files({'uuid': ['UUID_1', 'UUID_2']}) %}
 ```
 
 ## Publication functions
