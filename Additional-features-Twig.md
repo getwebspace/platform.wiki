@@ -1,7 +1,7 @@
 ## File functions
 
 ### files(array $criteria = [], $order = [], $limit = 10, $offset = null)
-returns a list of files (search by uuid)
+returns a list of files by criteria
 ```twig
 {% set files = files({'uuid': ['UUID_1', 'UUID_2']}) %}
 ```
@@ -51,8 +51,8 @@ returns a product or a list of products by criteria
 ### catalog_product_view(\Ramsey\Uuid\UuidInterface $uuid = null, $limit = 10)
 saves the item passed to the uuid argument, if null returns a list of items
 
-### catalog_order($unique)
-receiving order (searches by uuid, external_id)
+### catalog_order(array $criteria = [], $order = [], $limit = 10, $offset = null)
+receiving order by criteria
 ```twig
 {% set order = catalog_order('ORDER_UUID_HERE') %}
 ```
