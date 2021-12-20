@@ -9,7 +9,7 @@
 [[Plugins|Plugins]]
 
 ***
-**Сервер**
+**Server**
 
 [[Server Requirements|Server-Requirements]]
 
