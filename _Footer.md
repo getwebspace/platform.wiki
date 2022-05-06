@@ -1,1 +1,1 @@
-Have fun! :3
+Prepare for 2.0 !!
