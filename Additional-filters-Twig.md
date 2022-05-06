@@ -11,3 +11,15 @@ date format in the format specified in the CMS settings
 {{ now|df('d.m.Y') }}
 {{ publication.date|df('d.m.Y') }}
 ```
+
+### |locale
+i18n filter
+```twig
+{{ 'Привет'|locale}}
+```
+
+### |trans
+i18n filter for array
+```twig
+{{ {'ru': 'Привет', 'en': 'Hello'}|trans}}
+```
