@@ -56,7 +56,7 @@ apt install docker-ce docker-ce-cli docker-compose
 
 1. Clone the template repository:
 ```bash
-git clone https://github.com/0x12f/platform-template.git mysite
+git clone https://github.com/getwebspace/platform-template.git mysite
 ```
 _Note: `mysite` should be changed to a convenient name._
 
@@ -79,7 +79,7 @@ docker run --detach \
 --volume $PWD/theme:/var/container/theme:ro \
 --volume $PWD/var:/var/container/var:rw \
 --volume $PWD/var/upload:/var/container/public/uploads:rw \
-0x12f/platform:latest
+getwebspace/platform:latest
 ```
 Or modify the `docker-compose.yml` file to suit your needs.
 
