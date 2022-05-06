@@ -2,12 +2,15 @@
 
 2. Execute:
 ```bash
-docker pull 0x12f/platform:latest
+docker pull getwebspace/platform:latest
 ```
 
 3. Check write permissions:
 ```bash
-chmod -R 0666 resource chmod -R 0666 theme chmod -R 0777 var
+chmod -R 0755 plugin 
+chmod -R 0755 resource 
+chmod -R 0777 theme 
+chmod -R 0777 var
 ```
 
 4. Include container
