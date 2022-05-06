@@ -6,8 +6,8 @@
 <a name="spec-docker"><h2>Server Requirements (Docker)</h2></a>
 
 * Linux: Ubuntu/Debian
-* RAM: 512MB
-* HDD: 10GB
+* RAM: 128MB+
+* HDD: 1GB+
 * Docker: +
 
 <a name="spec-manual"><h2>Server Requirements (Manual)</h2></a>
