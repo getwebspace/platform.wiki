@@ -131,5 +131,14 @@ compares the pagination number with the passed one
 will return the current line `?query`  
 one value can be added/changed through arguments
 
+### build_query($url = '', array $params = [])
+### base64_encode(string $string)
+### base64_decode(string $string, bool $strict = false)
+### json_encode(string $json, ?bool $associative = true, int $depth = 512, int $flags = 0)
+### json_decode($value, int $flags = JSON_UNESCAPED_UNICODE, int $depth = 512)
+
 ### qr_code($value, $width = 256, $height = 256)
-returns a `<img>` tag with a base64 QR code and the given image dimensions
+returns `<img>` tag with a base64 QR code and the given image dimensions
+
+### oauth_url(string $provider = 'facebook|vk')
+returns `string` with link to provider
