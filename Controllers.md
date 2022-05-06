@@ -1,10 +1,5 @@
 ##### Table of Contents  
 [About controllers](#about)  
-[About Twig](#twig)  
-[First steps](#first-steps)  
-[Additional features Twig](#functions-twig)  
-[Models and Twig](#functions-twig)  
-[Mixins](#mixins)  
 
 <a name="about"><h2>About controllers</h2></a>
 All controllers have their own name according to a given pattern: `[layer]:[entity]{:[subentity]}:[action]`, where:
