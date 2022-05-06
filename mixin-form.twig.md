@@ -1,14 +1,14 @@
-Генерирует Bootstrap совместимый блок `<div data-input class="checkbox|radio|form-group" ...`
+Generates a Bootstrap compliant block `<div data-input class="checkbox|radio|form-group" ...`
 
-### Использование
+### Usage
 ```twig
 {% include 'mixin/form.twig' with {
-    'label': 'Заголовок',
-    'description': 'Описание',
-    'message': 'Сообщение',
-    'prefix': 'Перед полем',
-    'postfix': 'После поля',
-    'type': '',
+    'label': 'Login',
+    'description': 'Username or email',
+    'message': 'Be careful',
+    'prefix': 'Before field',
+    'postfix': 'After field',
+    'type': 'text', // text|email|tel|number|checkbox|radio
     'name': 'my-field-name',
     'args': {
         'method': 'post',
@@ -18,9 +18,9 @@
             'arg1': 'val1', 'arg2': ''
         },
         'option': {
-            'yes':'Да', 'no':'Нет'
+            'yes':'Yes', 'no':'No'
         },
-        'placeholder': 'Введите текст..',
+        'placeholder': 'Enter text..',
         'value': '8',
         'step': 2,
         'min': 0,
@@ -32,9 +32,9 @@
     }
 } %}
 ```
-Примесь работает с любым типом HTML5 полей `input`, `textarea`, `select`.
+Mixin works with any type of HTML5 field `input`, `textarea`, `select`.
 
-Так же полученное, в ходе использования, поле будет получать значение из текущих POST или GET параметров, а также получать класс `has-error` в случае если поле заполнено с ошибкой.
+Also received during use, the field will receive the value from the current POST or GET parameters, and also receive the `has-error` class in case the field is filled with an error.
 
 ### SRC
-[/src/Template/mixin/form.twig](https://github.com/0x12f/platform/blob/master/src/Template/mixin/form.twig)
+[/src/Template/mixin/form.twig](https://github.com/getwebspace/platform/blob/master/src/Template/mixin/form.twig)
