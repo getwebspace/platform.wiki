@@ -22,7 +22,7 @@ The detailed setting can be seen in the file [Dockerfile](https://github.com/0x1
 
 <a name="server-recommendation"><h2>Cloud servers</h2></a>
 
-|        #        |                  vscale                 |                                                           digitalocean                                                           |
+|        #        |             vds.selectel.ru             |                                                           digitalocean                                                           |
 |:---------------:|:---------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------:|
 |     Location    | Moscow, Russia/Saint-Petersburg, Russia | Amsterdam, Netherlands/Bangalore, India/Frankfurt, Germany/London, UK/New York, USA/San Francisco, USA/Toronto, Canada/Singapore |
 |       CPU       |                  1 Core                 |                                                              1 Core                                                              |
