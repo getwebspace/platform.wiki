@@ -13,8 +13,8 @@
 <a name="spec-manual"><h2>Server Requirements (Manual)</h2></a>
 
 * Web-server: Nginx + Push Stream Module
-* PHP: v7.4 + zip + opcache + gd + imagick + gettext + mbstring
-* Database: any PDO-compliant (default: SQLite)
+* PHP: v8.1 + zip + opcache + gd + imagick + gettext + mbstring
+* Database: PDO-compliant (SQLite, MySQL/MariaDB)
 * Composer: +
 * Redis: +
 
