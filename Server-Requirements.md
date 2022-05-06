@@ -30,4 +30,4 @@ The detailed setting can be seen in the file [Dockerfile](https://github.com/0x1
 |       SSD       |                  20 GB                  |                                                               25 GB                                                              |
 |      Other      |       Backup, DNS, Live Stat, API       |                  Database, Unlimited storage, Backup, Snapshots DNS, Load balancers, Firewalls, Monitoring, API                  |
 | Price per month |                 200 RUB                 |                                                               5 USD                                                              |
-|       Link      |      [vscale.io](https://vscale.io)     |                                          [DigitalOcean](https://m.do.co/c/742331c6c425)                                          |
+|       Link      |      [vds.selectel.ru](https://vds.selectel.ru)     |                                          [DigitalOcean](https://m.do.co/c/742331c6c425)                                          |
