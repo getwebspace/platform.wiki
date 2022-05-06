@@ -111,6 +111,9 @@ compares the current path
 ### current_path($withQueryString = false)
 returns the current path
 
+### _(array|string|Collection $singular, ?string $plural = null, ?int $count = null)
+i18n function
+
 ### form($type, $name, $args = [])
 returns a form element ([src](https://github.com/alksily/support/blob/master/src/Form.php#L31))  
 See usage example [form.twig](mixin-form.twig)
