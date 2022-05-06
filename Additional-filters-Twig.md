@@ -15,11 +15,11 @@ date format in the format specified in the CMS settings
 ### |locale
 i18n filter
 ```twig
-{{ 'Привет'|locale}}
+{{ 'Привет'|locale }}
 ```
 
 ### |trans
 i18n filter for array
 ```twig
-{{ {'ru': 'Привет', 'en': 'Hello'}|trans}}
+{{ {'ru': 'Привет', 'en': 'Hello'}|trans }}
 ```
