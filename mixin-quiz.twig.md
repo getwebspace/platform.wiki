@@ -1,7 +1,7 @@
 Quiz template with JavaScript on jQuery.
 
 ### Twig options
-| Ключ.           | Описание                           |
+| Key             | Desc                               |
 |:---------------:|:----------------------------------:|
 | action          | form action url                    |
 | title           | poll global title                  |
