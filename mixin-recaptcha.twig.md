@@ -1,16 +1,16 @@
-Подключает JavaScript библиотеку [reCAPTCHA](https://www.google.com/recaptcha/intro/v3.html) от Google.
+Connects JavaScript library [reCAPTCHA](https://www.google.com/recaptcha/intro/v3.html) from Google.
 
-### Параметры в настройках
-- `integration_recaptcha` - включает выключат проверку reCAPTCHA
-- `integration_recaptcha_public` - публичный ключ
-- `integration_recaptcha_private` - приватный ключ
+### Options in Settings (CUP)
+- `integration_recaptcha` - enable disable checkreCAPTCHA
+- `integration_recaptcha_public` - public key
+- `integration_recaptcha_private` - private key
 
-### Метод `grecaptcha.getToken`
-После загрузки библиотеки миксин добавляет в объект `grecaptcha` метод `async getToken()`.  
-При использовании которого возвращается токен reCAPTCHA.
+### Method `grecaptcha.getToken`
+After loading the library, the mixin adds an `async getToken()` method to the `grecaptcha` object.
+When used, a reCAPTCHA token is returned.
 
-### Пассивный обработчик форм
-Добавьте тегу `form` атрибут `data-grecaptcha` и при событии `submit` будет получен токен reCAPTCHA, который будет добавлен как `input` в форму и событие `submit` будет брошено снова.
+### Passive Form Processor
+Add the `data-grecaptcha` attribute to the `form` tag and the `submit` event will receive a reCAPTCHA token, which will be added as `input` to the form and the `submit` event will be thrown again.
 
 ### SRC
-[/src/Template/mixin/recaptcha.twig](https://github.com/0x12f/platform/blob/master/src/Template/mixin/recaptcha.twig)
+[/src/Template/mixin/recaptcha.twig](https://github.com/getwebspace/platform/blob/master/src/Template/mixin/recaptcha.twig)
