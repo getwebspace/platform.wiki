@@ -1,6 +1,5 @@
 ##### Table of Contents  
 [Overview](#overview)   
-[List of events](#list)   
 [Example](#example)   
 
 <a name="overview"><h2>Overview</h2></a>
