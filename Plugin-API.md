@@ -18,7 +18,15 @@ Main functions of plugins:
 * `addToolbarItem($params = [])` - add button on toolbar
 * `enableNavigationItem($params = [])` - add sidebar menu point
 * `map(array $params)` - add new controller
+* `addLocale(string $original, string $translated)` - add new line in current locale table
+* `addLocales(array $strings)` - new array of lines in current locale table
+* `publish(string $channel, mixed $data = [])` - publish a data to a channel
+* `subscribe(string|array $channels, callable $handler)` - subscribe a handler to a channel
 * `render($template, array $data = [])` - render twig template
+
+Replaced functions:
+* `before(Request $request, string $routeName)` - function will be executed BEFORE processing the selected group of routes
+* `after(Request $request, string $routeName, string $routeName)` - function will be executed AFTER processing the selected group of routes
 
 #### SRC
 [/src/Domain/AbstractPlugin.php](https://github.com/0x12f/platform/blob/master/src/Domain/AbstractPlugin.php)
