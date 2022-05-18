@@ -29,7 +29,7 @@ Static functions:
 * `getStorage(string $key, $default = null, ?string $namespace = null)` - session static storage get key-value + namespace (default value const NAME)
 
 #### SRC
-[/src/Domain/AbstractPlugin.php](https://github.com/0x12f/platform/blob/master/src/Domain/AbstractPlugin.php)
+[/src/Domain/AbstractPlugin.php](https://github.com/getwebspace/platform/blob/master/src/Domain/AbstractPlugin.php)
 
 <a name="create"><h2>Create simple Plugin</h2></a>
 
