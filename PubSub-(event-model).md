@@ -29,7 +29,7 @@ In plugin constructor:
 $this
     ->subscribe(
         ['cup:catalog:data:import', 'cup:catalog:category:add', 'cup:catalog:category:edit', 'cup:catalog:category:delete', 'cup:catalog:product:add', 'cup:catalog:product:edit', 'cup:catalog:product:delete'],
-        function () {
+        function (mixed $model) {
             // some action
         }
     )
