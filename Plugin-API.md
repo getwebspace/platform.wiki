@@ -16,8 +16,8 @@ Main functions of plugins:
 * `map(array $params)` - add new controller
 * `addLocale(string $original, string $translated)` - add new line in current locale table
 * `addLocales(array $strings)` - new array of lines in current locale table
-* `publish(string $channel, mixed $data = [])` - publish a data to a channel
-* `subscribe(string|array $channels, callable $handler)` - subscribe a handler to a channel
+* `publish(string $channel, mixed $data = [])` - publish a data to a channel ([[see pubsub|PubSub-(event-model)]])
+* `subscribe(string|array $channels, callable $handler)` - subscribe a handler to a channel ([[see pubsub|PubSub-(event-model)]])
 * `render($template, array $data = [])` - render twig template
 
 Overridable functions:
