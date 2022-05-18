@@ -24,6 +24,8 @@
 
 [[Template|Template]]
 
+[[PubSub (Event Model)|PubSub-(event-model)]]
+
 [[HTTPS API|HTTPS-API]]
 
 [[Plugin API|Plugin-API]]
