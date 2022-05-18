@@ -6,10 +6,6 @@
 Plugins allow you to extend the functionality of the WSE.
 See our plugin list for example: [Plugins](Plugins)
 
-Static functions:
-* `setStorage(string $key, $value)` - session static storage set key-value
-* `getStorage(string $key, $default = null, ?string $namespace = null)` - session static storage get key-value + namespace (default value const NAME)
-
 Main functions of plugins:
 * `setTemplateFolder(string $path)` - set path for plugin twig templates
 * `setHandledRoute(...$name)` - set names of the controllers processed in plugin in methods `before` and `after`
@@ -24,9 +20,13 @@ Main functions of plugins:
 * `subscribe(string|array $channels, callable $handler)` - subscribe a handler to a channel
 * `render($template, array $data = [])` - render twig template
 
-Replaced functions:
+Overridable functions:
 * `before(Request $request, string $routeName)` - function will be executed BEFORE processing the selected group of routes
 * `after(Request $request, string $routeName, string $routeName)` - function will be executed AFTER processing the selected group of routes
+
+Static functions:
+* `setStorage(string $key, $value)` - session static storage set key-value
+* `getStorage(string $key, $default = null, ?string $namespace = null)` - session static storage get key-value + namespace (default value const NAME)
 
 #### SRC
 [/src/Domain/AbstractPlugin.php](https://github.com/0x12f/platform/blob/master/src/Domain/AbstractPlugin.php)
