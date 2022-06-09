@@ -1,7 +1,59 @@
 ##### Table of Contents  
+[User](#user)  
 [Page](#page)  
 [Catalog Category](#catalog-category)  
 [Catalog Product](#catalog-product)  
+
+<a name="user"><h2>User</h2></a>
+```json
+{
+    "uuid": "38e30af7-a3e2-4c19-b38a-13aa749524d7",
+    "username": "alksily",
+    "email": "alksily@[mail].com",
+    "phone": "+380639000045",
+    "password": "$argon2id$v=19$m=65536,t=4,p=1$b0hMbkNNeG9OeFNNaVFRLw$TdZt51NW0ss6z33cRKbYKDSdB8nRwL5UtcCCcqmCK7Y",
+    "firstname": "Aleksey",
+    "lastname": "Ilyin",
+    "patronymic": "",
+    "birthdate": "1991-09-30 00:00:00",
+    "gender": "Male",
+    "address": "Ukraine, Lviv",
+    "additional": "test",
+    "allow_mail": true,
+    "company": {
+        "title": "Horns and hooves",
+        "position": "Middle manager"
+    },
+    "legal": {
+        "code": "11112222",
+        "number": "11122233345"
+    },
+    "messenger": [],
+    "status": "work",
+    "group_uuid": "daa68dc4-85c5-47c9-958b-5fb9893dfbd1",
+    "group": {
+        "uuid": "daa68dc4-85c5-47c9-958b-5fb9893dfbd1",
+        "title": "root",
+        "access": []
+    },
+    "register": "2020-12-27 16:04:23",
+    "change": "2022-06-04 07:53:24",
+    "website": "https:\/\/getwebspace.org",
+    "source": "self-registration",
+    "auth_code": "879-429-428",
+    "language": "ru",
+    "external_id": "1",
+    "token": [],
+    "integrations": [],
+    "session": {
+        "ip": "164.92.193.209",
+        "date": "2022-06-09 12:44:06"
+    },
+    "files": [],
+    "publications": [],
+    "orders": []
+}
+```
 
 <a name="page"><h2>Page</h2></a>
 ```json
