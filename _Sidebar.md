@@ -20,6 +20,8 @@
 ***
 **For developers**
 
+[[Entities|Entities]]
+
 [[Controllers|Controllers]]
 
 [[Template|Template]]
