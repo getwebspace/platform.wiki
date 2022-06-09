@@ -2,8 +2,27 @@
 [Catalog Category](#catalog-category)  
 [Catalog Product](#catalog-product)  
 
-<a name="catalog-category"><h2>Catalog Category</h2></a>
+<a name="page"><h2>Page</h2></a>
+```json
+{
+    "uuid": "28098097-4aa0-46a7-8c97-2b1740e4c0b8",
+    "title": "Contacts",
+    "address": "contacts",
+    "date": "2019-12-06 13:31:00",
+    "content": "<div class=\"row\">\r\n    <div class=\"col-lg-6 contact-info\">\r\n        <h4>Консультации и заказы по телефонам<\/h4>\r\n        <p>пр-т. Червоной Калины, XXX, Львов, Украина<\/p>\r\n        <p>+380 00 123-45-67<\/p>\r\n        <p>info@example.com<\/p>\r\n\r\n        <form action=\"\/form\/forma-kontaktov\" class=\"contact-form\" data-grecaptcha=\"\" enctype=\"multipart\/form-data\" method=\"post\">\r\n            <input type=\"text\" name=\"name\" placeholder=\"Ваше имя\" value=\"\">\r\n            <input type=\"email\" name=\"email\" placeholder=\"Ваш E-Mail\" value=\"\">\r\n            <input type=\"text\" name=\"subject\" placeholder=\"Тема\" value=\"\">\r\n            <textarea placeholder=\"Сообщение\" name=\"message\" value=\"\"><\/textarea>\r\n            <input type=\"file\" name=\"files\" value=\"\">\r\n            <button class=\"site-btn\">Отправить<\/button>\r\n        <\/form>\r\n    <\/div>\r\n<\/div>\r\n<div class=\"map\">\r\n    <iframe src=\"https:\/\/www.google.com\/maps\/embed?pb=!1m18!1m12!1m3!1d2576.169856502267!2d24.056863715926543!3d49.78287064312086!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473ae86790152a21%3A0x421af823f635ef32!2z0L_RgC3Rgi4g0KfQtdGA0LLQvtC90L7QuSDQmtCw0LvQuNC90YssIDEwOC0xMTAsINCb0YzQstC-0LIsINCb0YzQstC-0LLRgdC60LDRjyDQvtCx0LvQsNGB0YLRjCwgNzkwMDA!5e0!3m2!1sru!2sua!4v1643974516217!5m2!1sru!2sua\" width=\"600\" height=\"450\" style=\"border:0;\" allowfullscreen=\"\" loading=\"lazy\"><\/iframe>\r\n<\/div>",
+    "type": "text",
+    "meta": {
+        "title": "",
+        "description": "",
+        "keywords": ""
+    },
+    "template": "contacts.twig",
+    "files": []
+}
 
+```
+
+<a name="catalog-category"><h2>Catalog Category</h2></a>
 ```json
 {
     "uuid": "b5da2cd8-57d4-4edd-aeeb-7696eeab1334",
