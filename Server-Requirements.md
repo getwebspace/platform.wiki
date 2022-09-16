@@ -12,9 +12,9 @@
 
 <a name="spec-manual"><h2>Server Requirements (Manual)</h2></a>
 
-* Web-server: Nginx + Push Stream Module
+* Web-server: Nginx
 * PHP: v8.1 (php8.1-cli php8.1-common php8.1-curl php8.1-gd php8.1-intl php8.1-mbstring php8.1-opcache php8.1-readline php8.1-soap php8.1-xml php8.1-yaml php8.1-zip [php8.1-mysql php8.1-sybase])
-* Database: PDO-compliant (SQLite, MySQL/MariaDB)
+* Database: PDO-compliant (SQLite, MySQL/MariaDB, MSSQL)
 * Composer: +
 * Redis: +
 
