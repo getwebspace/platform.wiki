@@ -12,8 +12,7 @@ Field `oAuth` filling example:
         "options": {
             "identity.fields": [
                 "email",
-                "name",
-                "picture.width(99999)"
+                "name"
             ]
         }
     }
