@@ -1,4 +1,4 @@
-Implementing oAuth in a project using the `[socialconnect/auth](https://github.com/socialconnect/auth)` library, support 30+ providers such as Facebook, Google, Twitter, GitHub, Vk and another.
+Implementing oAuth in a project using the [socialconnect/auth](https://github.com/socialconnect/auth) library, support 30+ providers such as Facebook, Google, Twitter, GitHub, Vk and another.
 
 Field `oAuth` filling example:
 ```json
