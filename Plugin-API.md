@@ -14,8 +14,8 @@ Main functions of plugins:
 * `addToolbarItem($params = [])` - add button on toolbar
 * `enableNavigationItem($params = [])` - add sidebar menu point
 * `map(array $params)` - add new controller
-* `addLocale(string $original, string $translated)` - add new line in current locale table
-* `addLocales(array $strings)` - new array of lines in current locale table
+* `addLocale(string $code, array $strings = [])` - add new locale lines
+* `addLocaleFromFile(string $code, string $path)` - add new locale lines from file
 * `publish(string $channel, mixed $data = [])` - publish a data to a channel ([[see pubsub|PubSub-(event-model)]])
 * `subscribe(string|array $channels, callable $handler)` - subscribe a handler to a channel ([[see pubsub|PubSub-(event-model)]])
 * `render($template, array $data = [])` - render twig template
