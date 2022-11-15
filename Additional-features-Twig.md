@@ -36,12 +36,6 @@ returns a list of product categories
 ### catalog_category_parents(\App\Domain\Entities\Catalog\Category $category = null)
 returns a list of parent categories for the selected category
 
-### catalog_products(array $criteria = [], $order = [], $limit = 10, $offset = null)
-getting a list of products by criteria
-```twig
-{% set products = catalog_products({'category': 'CATEGORY_UUID_HERE'}) %}
-```
-
 ### catalog_product(array $criteria = [], $order = [], $limit = 10, $offset = null)
 returns a product or a list of products by criteria
 ```twig
