@@ -1,90 +1,85 @@
-Подключает JavaScript библиотеку для реализации функционала корзины в каталоге.
+Add a JavaScript library to implement the shopping cart functionality in a directory.
 
-### Опции скрипта
-|      Ключ       |  По-умолчанию  |                           Описание                          |
-|:---------------:|:--------------:|:-----------------------------------------------------------:|
-|     storage     | 'catalog-cart' |   Ключ под которым в localStorage хранятся данные корзины   |
-| init.listeners  |      true      |     Инициализировать ли слушатели событий автоматически     |
-|  init.handlers  |      true      |        Инициализировать ли обработчики автоматически        |
-|cart.group_header|      false     |              Отображение заголовков групп товаров           |
-|  cart.columns   |      [...]     |                  Настройка колонок корзины                  |
-|   cart.style    |     'table'    | На основе каких тегов генерировать таблицу 1. table, 2. div |
-|   cart.class    |       ''       |                 Дополнительный класс корзины                |
-|    cart.url     |       ''       |                  Адрес обработчика корзины                  |
-|    item_type    |    'product'   |                  Тип элемента по-умолчанию                  |
-|    precision    |       {}       |           Настройки отображения точности значений           |
-|    selectors    |       {}       |        Селекторы для меток, свойств, блоков и кнопок        |
-|     events      |       {}       |              Дополнительные обработчики событий             |
+### Script Options
+|        Key        |    Default     |                          Description                          |
+|:-----------------:|:--------------:|:-------------------------------------------------------------:|
+|      storage      | 'catalog-cart' | The key under which the basket data is stored in localStorage |
+|  init.listeners   |      true      |      Whether to initialize event listeners automatically      |
+|   init.handlers   |      true      |         Whether to initialize handlers automatically          |
+| cart.group_header |     false      |               Displaying product group headers                |
+|   cart.columns    |     [...]      |                   Customizing cart columns                    |
+|    cart.style     |    'table'     |   Based on which tags to generate a table 1. table, 2. div    |
+|    cart.class     |       ''       |                     Additional cart class                     |
+|     cart.url      |       ''       |                     Cart handler address                      |
+|     item_type     |   'product'    |                     Default element type                      |
+|      format       |       {}       |             Sets the format of numbers and prices             |
+|     selectors     |       {}       |     Selectors for labels, properties, blocks, and buttons     |
+|      events       |       {}       |                   Additional event handlers                   |
 
 ### item defaults
-```js
+```json
 {
-    'uuid': '', // уникальный UUID товара
-    'url': '', // ссылка на товар (колонка "url")
-    'thumb': '', // ссылка на картинку (колонка "thumb")
-    'title': '', // наименование (колонка "title")
-    'price': 0, // стоимость единицы (колонка "price")
-    'vendorcode': '',
-    'group': '', // ключевое слово для группировки
-    'quantity': 1, // количество в позиции (колонка "quantity")
-    'quantity_step': 1, // шаг изменения количества
-    'type': 'product', // тип позиции (по-умолчанию "product")
+    "uuid": "",
+    "url": "", // product url
+    "thumb": "", // picture url 
+    "title": "",
+    "price": 0,
+    "vendorcode": "",
+    "group": "", // use to group items in the cart table
+    "quantity": 1, // this attribute can be specified in the input tag
+    "quantity_step": 1 // e.g. product is liquid, you can specify 0.1 as 100ml
 }
 ```
 
 ### cart.columns
-
-Параметры колонки корзины:
-```js
+Cart Column Options:
+```json
 {
-    label: '', // заголовок
-    attr: 'thumb', // тип колонки
-    view: null, // html содержимое
-    class: null, // имя класса колонки
-    style: null // стили колонки
+    "label": "", // заголовок
+    "attr": "thumb", // тип колонки
+    "view": null, // html содержимое
+    "class": null, // имя класса колонки
+    "style": null // стили колонки
 }
 ```
 
 **cart.columns.attr**
-
-Варианты значения: `title`, `thumb`, `decrement`, `increment`, `quantity`, `price`, `total`, `remove`
+Value options: `title`, `thumb`, `decrement`, `increment`, `quantity`, `price`, `total`, `remove`
 
 ### cart.style
+The cart table can be generated from `table` or `div` blocks, depending on your needs.
 
-Таблица корзины может быть сгенерирована на основе `table` или `div` блоков, в зависимости от нужд.
-
-### precision
-
-Задает количество нулей после запятой
+### format
+Sets the format of numbers and prices
 ```js
-precision: {
-    count: 0, // в количествах
-    price: 2, // в стоимостях
+"format": {
+    "count": ['{{ _language }}', {minimumFractionDigits: 0, maximumFractionDigits: 2}], // in item counts
+    "price": ['{{ _language }}', {style: 'currency', currency: 'USD', minimumFractionDigits: 0, maximumFractionDigits: 2}], // in item prices and totals
 },
 ```
 
 ### selectors
-
-Список селекторов по-умолчанию, значения можно изменить на удобные.
+Default selector list, values can be changed to suit your needs.
 ```js
-selectors: {
-    'item': 'data-catalog-item', // элемент
-    'item-attr': 'data-catalog-item-attr', // атрибут элемента
-    'item-add': 'data-catalog-item-add', // кнопка добавления элемента в корзину
-    'cart': 'data-catalog-cart', // место для корзины
-    'cart-data': 'data-catalog-cart-data', // поле данных клиента
-    'cart-checkout': 'data-catalog-cart-checkout', // кнопка отправки корзины
-    'count-items': 'data-catalog-cart-count', // счетчик количества
-    'count-total': 'data-catalog-cart-total', // счетчик общей стоимости
-}
+"selectors": {
+  "item": "data-catalog-item", // item (e.g. product or service in catalog)
+  "item-attr": "data-catalog-item-attr", // item attr (price, color, etc)
+  "item-attr-value": "data-catalog-item-attr-value", // item attr value
+  "item-add": "data-catalog-item-add", // button add to cart
+  "cart": "data-catalog-cart", // cart place
+  "cart-data": "data-catalog-cart-data", // cart data (client field: name, phone, etc)
+  "cart-checkout": "data-catalog-cart-checkout", // button cart checkout
+  "count-items": "data-catalog-cart-count", // counter place (count items in cart)
+  "count-total": "data-catalog-cart-total", // counter place (count total price of items)
+},
 ```
 
-Селекторы используются для упрощения поиска товара и его параметров.
+Selectors are used to simplify the search for a product and its parameters.
 
 ### events
 ```js
-events: {
-    'on:ready': null,
+"events": {
+    'on:ready': function (data, cart) { /* ... */ },
     'on:cart': null,
     'on:cart:add': null,
     'on:cart:update': null,
@@ -95,50 +90,50 @@ events: {
 }
 ```
 
-Эти события будут отрабатывать в нужное время.
+These events will be fired at the right time.
 
-Кроме того, эти события можно слушать через `$(window)`:
+In addition, these events can be listened to via `$(window)`:
 ```js
 $(window).on('event:catalog:ready', (data, cart, window_catalog) => { ... });
 ```
 
-### Пример использования
+### Usage example
 ```twig
 <div class="row">
     <div class="col-md-12">
-        В корзине <span data-catalog-cart-count>0</span><br>
-        На сумму <span data-catalog-cart-total>0</span>
+        In cart <span data-catalog-cart-count>0</span><br>
+        For the amount <span data-catalog-cart-total>0</span>
     </div>
 </div>
 
 <div class="row">
     <div class="col-md-12">
         <section data-catalog-item>
-            <h2>Товар 1</h2>
+            <h2>Product 1</h2>
             <h3>300.00</h3>
             
             <input type="number" data-catalog-item-attr="quantity" min="1" value="1">
-            <a href="#" data-catalog-item-add>В корзину</a>
+            <a href="#" data-catalog-item-add>Add to cart</a>
             
             <div style="display: none;">
                 <span data-catalog-item-attr="uuid">1</span>
                 <span data-catalog-item-attr="url">/catalog/example/product</span>
-                <span data-catalog-item-attr="title">Товар 1</span>
+                <span data-catalog-item-attr="title">Product 1</span>
                 <span data-catalog-item-attr="price">300.00</span>
             </div>
         </section>
         
         <section data-catalog-item>
-            <h2>Товар 2</h2>
+            <h2>Product 2</h2>
             <h3>250.00</h3>
             
             <input type="number" data-catalog-item-attr="quantity" min="1" value="1">
-            <a href="#" data-catalog-item-add>В корзину</a>
+            <a href="#" data-catalog-item-add>Add to cart</a>
             
             <div style="display: none;">
                 <span data-catalog-item-attr="uuid">2</span>
                 <span data-catalog-item-attr="url">/catalog/example/other-product</span>
-                <span data-catalog-item-attr="title">Товар 2</span>
+                <span data-catalog-item-attr="title">Product 2</span>
                 <span data-catalog-item-attr="price">250.00</span>
             </div>
         </section>
@@ -153,24 +148,23 @@ $(window).on('event:catalog:ready', (data, cart, window_catalog) => { ... });
     window.catalog = {
         cart: {
             columns: [
-                {label: '', attr: 'thumb', view: null, class: null, style: 'width: 10%; text-align: center;'},
-                {label: 'Наименование', attr: 'title', view: null, class: null, style: null},
-                {label: 'Артикул', attr: 'vendorcode', view: null, class: null, style: null},
+                {label: 'Title', attr: 'title', view: null, class: null, style: 'text-align: center;'},
+                {label: 'Code', attr: 'vendorcode', view: null, class: null, style: 'text-align: center;'},
                 {label: '-', attr: 'decrement', view: null, class: null, style: 'width: 10%; text-align: center;'},
-                {label: 'Количество', attr: 'quantity', view: null, class: null, style: 'width: 15%;'},
+                {label: 'Quantity', attr: 'quantity', view: null, class: null, style: 'width: 15%;'},
                 {label: '+', attr: 'increment', view: null, class: null, style: 'width: 10%; text-align: center;'},
-                {label: 'Стоимость', attr: 'price', view: null, class: null, style: 'text-align: right;'},
-                {label: 'Всего', attr: 'total', view: null, class: null, style: 'text-align: right;'},
-                {label: 'Убрать', attr: 'remove', view: null, class: null, style: 'text-align: center;'},
+                {label: 'Cost', attr: 'price', view: null, class: null, style: 'text-align: center;'},
+                {label: 'Total', attr: 'total', view: null, class: null, style: 'text-align: center;'},
+                {label: 'Remove', attr: 'remove', view: null, class: null, style: 'text-align: center;'},
             ],
             style: 'table'
         },
         events: {
             'on:cart:update': (data, cart, obj) => {
-                alert('Корзина обновлена' + data.title + ' (x' + data.quantity + ') теперь в корзине.');
+                alert('Cart updated' + data.title + ' (x' + data.quantity + ').');
             },
             'on:cart:add': (data) => {
-                alert('Товар добавлен ' + data.title + ' (x' + data.quantity + ') в корзине.');
+                alert('Product added ' + data.title + ' (x' + data.quantity + ').');
             }
         }
     }
