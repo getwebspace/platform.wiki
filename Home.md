@@ -1,7 +1,7 @@
 <h3>WebSpace Engine</h3>
 <p>Free open source multi-user site engine with great functionality</p>
 
-<table>
+<table width="100%">
     <tr>
         <td width="50%">
             <b>Demo version</b><br>
