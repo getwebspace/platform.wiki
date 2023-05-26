@@ -2,6 +2,9 @@
 
 [[Home|Home]]
 
+***
+**Usage**
+
 [[Features|Features]]
 
 [[Opportunities | Opportunities]]
