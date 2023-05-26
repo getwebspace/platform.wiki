@@ -10,7 +10,7 @@
     "uuid": "38e30af7-a3e2-4c19-b38a-13aa749524d7",
     "username": "alksily",
     "email": "alksily@[mail].com",
-    "phone": "+380639000045",
+    "phone": "+380639000000",
     "password": "$argon2id$v=19$m=65536,t=4,p=1$b0hMbkNNeG9OeFNNaVFRLw$TdZt51NW0ss6z33cRKbYKDSdB8nRwL5UtcCCcqmCK7Y",
     "firstname": "Aleksey",
     "lastname": "Ilyin",
