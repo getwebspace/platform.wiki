@@ -7,6 +7,8 @@ API handler address: `/api/v1/[..entity..]`
 
 > The API can be turned on and off from the settings, you can also restrict access to the controller for anonymous users.
 
+`Since version 3.0+ supports CRUD via HTTP Methods: GET - read, POST/PUT - create, PATCH - update, DELETE - delete`
+
 #### Request parameters
 
 Where `[..entity..]` may one of:  
