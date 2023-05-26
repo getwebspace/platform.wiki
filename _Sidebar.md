@@ -3,7 +3,7 @@
 [[Home|Home]]
 
 ***
-**Usage**
+** Information**
 
 [[Features|Features]]
 
@@ -12,7 +12,7 @@
 [[Plugins|Plugins]]
 
 ***
-**Server**
+**Usage**
 
 [[Server Requirements|Server-Requirements]]
 
