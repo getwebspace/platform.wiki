@@ -3,7 +3,7 @@
 [[Home|Home]]
 
 ***
-** Information**
+**Information**
 
 [[Features|Features]]
 
