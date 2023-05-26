@@ -3,7 +3,7 @@
 [Getting data from Controller](#getting-controller)  
 
 <a name="getting-api"><h2>Getting data from API</h2></a>
-API handler address: `/api/[..entity..]`
+API handler address: `/api/v1/[..entity..]`
 
 > The API can be turned on and off from the settings, you can also restrict access to the controller for anonymous users.
 
@@ -20,7 +20,7 @@ In addition, you can pass request parameters in the GET string, such as:
 ```bash
 curl -X GET \
 -H "Accept: application/json" \
-"http://domain.com/api/publication?address=blog\/zapisy-5"
+"http://domain.com/api/v1/publication?address=blog\/zapisy-5"
 ```
 
 ```json
@@ -61,7 +61,7 @@ curl -X GET \
 ```bash
 curl -X GET \
 -H "Accept: application/json" \
-"http://domain.com/api/file?limit=5"
+"http://domain.com/api/v1/file?limit=5"
 ```
 
 ```json
