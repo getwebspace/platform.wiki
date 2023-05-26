@@ -24,12 +24,20 @@
 * Ability to adjust the time
 * Ability to change the publication date
 * Ability to disable user registration
+* Catalog and products
+* Product attributes
+* Orders
+* Orders statuses
 * Editing users
+* User groups
+* Mail newsletter
+* Support SMTP or SendPulse
 * Possibility of setting a ban for the user
 * Tools for creating and editing templates directly in the admin panel
 * Automatic reduction of uploaded images while maintaining proportions to specified sizes
 * Convenient manager of uploaded pictures
-* Create a sitemap for Google and Yandex (_[plugin](https://github.com/0x12f/platform-plugin-seo)_)
+* Create a sitemap for Google and Yandex, `Robots.txt` file (_[plugin](https://github.com/0x12f/platform-plugin-seo)_)
 * Ability to protect against flooding using reCAPTCHA
+* Support i18n
 
 And much more..
