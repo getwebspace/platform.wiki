@@ -29,7 +29,7 @@
   </tr>
   <tr>
     <td colspan="2" align="center">
-        <table>
+        <table style="width: 100%">
             <tr>
                 <td><b>Information</b></td>
                 <td><b>Usage</b></td>
