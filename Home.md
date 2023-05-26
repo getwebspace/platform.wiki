@@ -55,6 +55,7 @@
                       <li>[[Entities|Entities]]</li>
                       <li>[[Controllers|Controllers]]</li>
                       <li>[[Template|Template]]</li>
+                      <li>[[Mixins|Mixins]]</li>
                       <li>[[PubSub (Event Model)|PubSub-(event-model)]]</li>
                       <li>[[HTTPS API|HTTPS-API]]</li>
                       <li>[[Plugin API|Plugin-API]]</li>
