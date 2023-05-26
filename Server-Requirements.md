@@ -13,10 +13,9 @@
 <a name="spec-manual"><h2>Server Requirements (Manual)</h2></a>
 
 * Web-server: Nginx
-* PHP: v8.1 (php8.1-cli php8.1-common php8.1-curl php8.1-gd php8.1-intl php8.1-mbstring php8.1-opcache php8.1-readline php8.1-soap php8.1-xml php8.1-yaml php8.1-zip [php8.1-mysql php8.1-sybase])
+* PHP: v8.2 (php8.2-cli php8.2-common php8.2-curl php8.2-gd php8.2-intl php8.2-mbstring php8.2-opcache php8.2-readline php8.2-soap php8.2-xml php8.2-yaml php8.2-zip)
 * Database: PDO-compliant (SQLite, MySQL/MariaDB, MSSQL)
 * Composer: +
-* Redis: +
 
 The detailed setting can be seen in the file [Dockerfile](https://github.com/0x12f/docker-service/blob/master/Dockerfile) container.
 
