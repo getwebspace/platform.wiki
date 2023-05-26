@@ -1,11 +1,12 @@
 <table>
   <tr>
-    <td colspan="2">
+    <td colspan="3">
         Welcome to the <b>WebSpace</b> Wiki, a publicly accessible and editable wiki for information.
     </td>
   </tr>
   <tr>
     <td><b>About</b></td>
+    <td><b>Demo</b></td>
     <td><b>Community</b></td>
   </tr>
   <tr>
@@ -15,34 +16,53 @@
         primarily intended for: online stores and mass media or blogs.
     </td>
     <td>
+        <a href="http://demo.getwebspace.org">Home page</a><br>
+        <a href="http://demo.getwebspace.org/cup">Control Panel</a> (login and password: <code>demo</code>)
+    </td>
+    <td>
         <a href="https://getwebspace.org/" target="_blank">getwebspace.org</a>
     </td>
   </tr>
   <tr>
     <td><b>Latest version</b></td>
-    <td><b>Build status</b></td>
+    <td colspan="2"><b>Build status</b></td>
   </tr>
   <tr>
     <td><img src="https://img.shields.io/github/v/release/getwebspace/platform" alt="Latest release"></td>
-    <td><img src="https://github.com/getwebspace/platform/workflows/Docker%20builder/badge.svg" alt="Build status"></td>
+    <td colspan="2"><img src="https://github.com/getwebspace/platform/workflows/Docker%20builder/badge.svg" alt="Build status"></td>
   </tr>
   <tr>
-    <td colspan="2">
-        <b>Demo</b>: <br>
-        <a href="http://demo.getwebspace.org">Home page</a><br>
-        <a href="http://demo.getwebspace.org/cup">Control Panel</a>
-        (login and password: <code>demo</code>)
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><b>Sections</b></td>
+    <td colspan="3" align="center"><b>Sections</b></td>
   </tr>
   <tr>
     <td><b>Information</b></td>
+    <td><b>Usage</b></td>
     <td><b>Development</b></td>
   </tr>
   <tr>
-    <td>TODO</td>
-    <td>TODO</td>
+    <td>
+        <ul>
+          <li>[[Features|Features]]</li>
+          <li>[[Opportunities | Opportunities]]</li>
+          <li>[[Plugins|Plugins]]</li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+          <li>[[Server Requirements|Server-Requirements]]</li>
+          <li>[[Installation (Docker)|Installation-(Docker)]]</li>
+          <li>[[Update (Docker)|Update-(Docker)]]</li>
+        </ul>
+    </td>
+    <td>
+        <ul>
+          <li>[[Entities|Entities]]</li>
+          <li>[[Controllers|Controllers]]</li>
+          <li>[[Template|Template]]</li>
+          <li>[[PubSub (Event Model)|PubSub-(event-model)]]</li>
+          <li>[[HTTPS API|HTTPS-API]]</li>
+          <li>[[Plugin API|Plugin-API]]</li>
+        </ul>
+    </td>
   </tr>
 </table>
