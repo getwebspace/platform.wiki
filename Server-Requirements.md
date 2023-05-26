@@ -22,12 +22,12 @@ The detailed setting can be seen in the file [Dockerfile](https://github.com/0x1
 
 <a name="server-recommendation"><h2>Cloud servers</h2></a>
 
-|        #        |             vds.selectel.ru             |                                                           digitalocean                                                           |
-|:---------------:|:---------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------:|
-|     Location    | Moscow, Russia/Saint-Petersburg, Russia | Amsterdam, Netherlands/Bangalore, India/Frankfurt, Germany/London, UK/New York, USA/San Francisco, USA/Toronto, Canada/Singapore |
-|       CPU       |                  1 Core                 |                                                              1 Core                                                              |
-|       RAM       |                  512 MB                 |                                                               1 GB                                                               |
-|       SSD       |                  20 GB                  |                                                               25 GB                                                              |
-|      Other      |       Backup, DNS, Live Stat, API       |                  Database, Unlimited storage, Backup, Snapshots DNS, Load balancers, Firewalls, Monitoring, API                  |
-| Price per month |                 200 RUB                 |                                                               5 USD                                                              |
-|       Link      |      [vds.selectel.ru](https://vds.selectel.ru)     |                                          [DigitalOcean](https://m.do.co/c/742331c6c425)                                          |
+|        #        |                                                                                                                     digitalocean |
+|:---------------:|---------------------------------------------------------------------------------------------------------------------------------:|
+|    Location     | Amsterdam, Netherlands/Bangalore, India/Frankfurt, Germany/London, UK/New York, USA/San Francisco, USA/Toronto, Canada/Singapore |
+|       CPU       |                                                                                                                           1 Core |
+|       RAM       |                                                                                                                           512 MB |
+|       SSD       |                                                                                                                            10 GB |
+|      Other      |                                   Database, Unlimited storage, Backup, Snapshots DNS, Load balancers, Firewalls, Monitoring, API |
+| Price per month |                                                                                                                            4 USD |
+|      Link       |                                                                                   [DigitalOcean](https://m.do.co/c/742331c6c425) |
