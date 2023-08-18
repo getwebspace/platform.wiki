@@ -62,8 +62,8 @@ _Note: `mysite` should be changed to a convenient name._
 
 2. Set write permissions:
 ```bash
-chmod -R 0755 plugin
-chmod -R 0755 resource 
+chmod -R 0777 plugin
+chmod -R 0777 resource 
 chmod -R 0777 theme 
 chmod -R 0777 var
 ```
