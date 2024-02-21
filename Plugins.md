@@ -18,21 +18,21 @@ $plugins->register(new \Plugin\Example\ExamplePlugin($container));
 
 ## Plugins
 
-### Turbo App plugin for WebSpace Engine
+### Turbo App
 
 Link [platform-plugin-turbo](https://github.com/getwebspace/platform-plugin-turbo)
 
-### Russian language for WebSpace Engine
+### Russian language
 Официальный перевод на русский язык
 
 Link [platform-lang-russian](https://github.com/getwebspace/platform-lang-russian)
 
-### Ukrainian language for WebSpace Engine
+### Ukrainian language
 Офіційний переклад українською мовою
 
 Link [platform-lang-ukrainian](https://github.com/getwebspace/platform-lang-ukrainian)
 
-### SearchOptimization
+### Search Optimization
 Search engine optimization plugin, generates XML files: SiteMap, Google Merchant Feed, Hotline, Yandex Market
 
 Link [platform-plugin-seo](https://github.com/getwebspace/platform-plugin-seo)
