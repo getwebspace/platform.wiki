@@ -47,10 +47,10 @@ Overridable functions:
 * `after(Request $request, string $routeName, string $routeName)` - function will be executed AFTER processing the selected group of routes
 
 #### SRC
-[/src/Domain/AbstractPlugin.php](https://github.com/getwebspace/platform/blob/master/src/Domain/AbstractPlugin.php)
-[/src/Domain/Plugin/AbstractPaymentPlugin.php](https://github.com/getwebspace/platform/blob/master/src/Domain/Plugin/AbstractPaymentPlugin.php)
-[/src/Domain/Plugin/AbstractLanguagePlugin.php](https://github.com/getwebspace/platform/blob/master/src/Domain/Plugin/AbstractLanguagePlugin.php)
-[/src/Domain/Plugin/AbstractDeliveryPlugin.php](https://github.com/getwebspace/platform/blob/master/src/Domain/Plugin/AbstractDeliveryPlugin.php)
+[/src/Domain/AbstractPlugin.php](https://github.com/getwebspace/platform/blob/master/src/Domain/AbstractPlugin.php)  
+[/src/Domain/Plugin/AbstractPaymentPlugin.php](https://github.com/getwebspace/platform/blob/master/src/Domain/Plugin/AbstractPaymentPlugin.php)  
+[/src/Domain/Plugin/AbstractLanguagePlugin.php](https://github.com/getwebspace/platform/blob/master/src/Domain/Plugin/AbstractLanguagePlugin.php)  
+[/src/Domain/Plugin/AbstractDeliveryPlugin.php](https://github.com/getwebspace/platform/blob/master/src/Domain/Plugin/AbstractDeliveryPlugin.php)  
 [/src/Domain/Plugin/AbstractLegacyPlugin.php](https://github.com/getwebspace/platform/blob/master/src/Domain/Plugin/AbstractLegacyPlugin.php)
 
 <a name="create"><h2>Create simple Plugin</h2></a>
