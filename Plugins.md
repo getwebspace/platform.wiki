@@ -1,8 +1,19 @@
 ## Installing plugins
-Place it in the `plugin` folder and connect it to` index.php` by adding the line:
+Place it in the `plugin` folder and connect it to `installed.php` by adding the line:
 ```php
-// awesome plugin
-$plugins->register(new \Plugin\Awesome\AwesomePlugin($container));
+<?php declare(strict_types=1);
+
+/** @var \DI\Container $container */
+
+// file for setup plugins
+// by $plugins register your plugin
+$plugins = $container->get('plugin');
+
+// Example
+$plugins->register(\Plugin\Example\ExamplePlugin::class);
+
+// or..
+$plugins->register(new \Plugin\Example\ExamplePlugin($container));
 ```
 
 ## Plugins
