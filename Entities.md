@@ -8,51 +8,46 @@
 <a name="user"><h2>User</h2></a>
 ```json
 {
-    "uuid": "38e30af7-a3e2-4c19-b38a-13aa749524d7",
-    "username": "alksily",
-    "email": "alksily@[mail].com",
-    "phone": "+380639000000",
-    "password": "$argon2id$v=19$m=65536,t=4,p=1$b0hMbkNNeG9OeFNNaVFRLw$TdZt51NW0ss6z33cRKbYKDSdB8nRwL5UtcCCcqmCK7Y",
-    "firstname": "Aleksey",
-    "lastname": "Ilyin",
-    "patronymic": "",
-    "birthdate": "1991-09-30 00:00:00",
-    "gender": "Male",
-    "address": "Ukraine, Lviv",
-    "additional": "test",
-    "allow_mail": true,
-    "company": {
-        "title": "Horns and hooves",
-        "position": "Middle manager"
-    },
-    "legal": {
-        "code": "11112222",
-        "number": "11122233345"
-    },
-    "messenger": [],
-    "status": "work",
-    "group_uuid": "daa68dc4-85c5-47c9-958b-5fb9893dfbd1",
-    "group": {
-        "uuid": "daa68dc4-85c5-47c9-958b-5fb9893dfbd1",
-        "title": "root",
-        "access": []
-    },
-    "register": "2020-12-27 16:04:23",
-    "change": "2022-06-04 07:53:24",
-    "website": "https:\/\/getwebspace.org",
-    "source": "self-registration",
-    "auth_code": "879-429-428",
-    "language": "ru",
-    "external_id": "1",
-    "token": [],
-    "integrations": [],
-    "session": {
-        "ip": "164.92.193.209",
-        "date": "2022-06-09 12:44:06"
-    },
-    "files": [],
-    "publications": [],
-    "orders": []
+  "uuid": "a79dc435-c746-48d1-8955-e342d4f29568",
+  "username": "alksily",
+  "email": "alksily@outlook.com",
+  "phone": "+79001112233",
+  "firstname": "Алексей",
+  "lastname": "Ильин",
+  "patronymic": "",
+  "name": {
+    "full": "Ильин Алексей",
+    "short": "И. Алексей"
+  },
+  "birthdate": "1991-09-30 00:00:00",
+  "gender": "Male",
+  "country": "Россия",
+  "city": "Москва",
+  "address": "ул. 1905 года",
+  "postcode": "111222",
+  "additional": "test",
+  "allow_mail": true,
+  "company": {
+    "title": "WebSpace",
+    "position": ""
+  },
+  "legal": {
+    "code": "",
+    "number": ""
+  },
+  "website": "",
+  "source": "",
+  "language": "",
+  "status": "work",
+  "group": {
+    "uuid": "0615b112-b357-4a74-b5d6-aef0046838b7",
+    "title": "Administrators"
+  },
+  "register": "2023-10-06 11:30:39",
+  "change": "2024-02-22 14:43:44",
+  "files": [],
+  "avatar": "https:\/\/www.gravatar.com\/avatar\/800d70a4b567339c9ee0cbe27cd6f731?d=identicon&s=100",
+  "external_id": ""
 }
 ```
 
