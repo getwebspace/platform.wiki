@@ -3,6 +3,7 @@
 [Page](#page)  
 [Catalog Category](#catalog-category)  
 [Catalog Product](#catalog-product)  
+[Catalog Order](#catalog-order)  
 
 <a name="user"><h2>User</h2></a>
 ```json
@@ -374,5 +375,146 @@
       "comment": ""
     }
   ]
+}
+```
+
+<a name="catalog-order"><h2>Catalog Order</h2></a>
+
+```json
+{
+  "uuid": "19a3f486-ac3f-41b2-a6f9-d0aaa9073cd9",
+  "serial": "1708093912",
+  "user": "a79dc435-c746-48d1-8955-e342d4f29568",
+  "delivery": {
+    "client": "Ильин Алексей",
+    "address": "ул. 1905 года"
+  },
+  "shipping": "2024-02-16 14:31:00",
+  "comment": "",
+  "phone": "+79001112233",
+  "email": "alksily@outlook.com",
+  "products": [
+    {
+      "uuid": "b266d169-dd3c-4a39-9e13-334239ab007b",
+      "title": "Apple iPhone 13 mini 128GB (Blue)",
+      "type": "product",
+      "address": "iphone\/iphone-13-mini\/apple-iphone-13-mini-128gb-blue",
+      "vendorCode": "",
+      "external_id": "",
+      "count": 1,
+      "price_type": "price",
+      "price": 26899,
+      "price_calculated": 32278.8,
+      "discount": 0,
+      "tax": 20,
+      "total": 26899,
+      "total_calculated": 32278.8,
+      "files": [
+        {
+          "name": "2021-09-14_21.47.39-1397x1397.jpg.webp",
+          "size": 18922,
+          "link": "\/uploads\/65392f9b5973e\/2021-09-14_21.47.39-1397x1397.jpg.webp",
+          "path": {
+            "full": "\/uploads\/65392f9b5973e\/2021-09-14_21.47.39-1397x1397.jpg.webp",
+            "middle": "\/uploads\/65392f9b5973e\/2021-09-14_21.47.39-1397x1397.jpg.webp",
+            "small": "\/uploads\/65392f9b5973e\/2021-09-14_21.47.39-1397x1397.jpg.webp"
+          },
+          "order": 1,
+          "comment": ""
+        },
+        {
+          "name": "9_1-1397x1397.jpg.webp",
+          "size": 15660,
+          "link": "\/uploads\/65392f9b53f24\/9_1-1397x1397.jpg.webp",
+          "path": {
+            "full": "\/uploads\/65392f9b53f24\/9_1-1397x1397.jpg.webp",
+            "middle": "\/uploads\/65392f9b53f24\/9_1-1397x1397.jpg.webp",
+            "small": "\/uploads\/65392f9b53f24\/9_1-1397x1397.jpg.webp"
+          },
+          "order": 2,
+          "comment": ""
+        },
+        {
+          "name": "18_2-1397x1397.jpg.webp",
+          "size": 28634,
+          "link": "\/uploads\/65392f9b55a33\/18_2-1397x1397.jpg.webp",
+          "path": {
+            "full": "\/uploads\/65392f9b55a33\/18_2-1397x1397.jpg.webp",
+            "middle": "\/uploads\/65392f9b55a33\/18_2-1397x1397.jpg.webp",
+            "small": "\/uploads\/65392f9b55a33\/18_2-1397x1397.jpg.webp"
+          },
+          "order": 3,
+          "comment": ""
+        },
+        {
+          "name": "19_2-1397x1397.jpg_1.webp",
+          "size": 16844,
+          "link": "\/uploads\/65392f9b57ca5\/19_2-1397x1397.jpg_1.webp",
+          "path": {
+            "full": "\/uploads\/65392f9b57ca5\/19_2-1397x1397.jpg_1.webp",
+            "middle": "\/uploads\/65392f9b57ca5\/19_2-1397x1397.jpg_1.webp",
+            "small": "\/uploads\/65392f9b57ca5\/19_2-1397x1397.jpg_1.webp"
+          },
+          "order": 4,
+          "comment": ""
+        },
+        {
+          "name": "3_1-1397x1397.jpg.webp",
+          "size": 26576,
+          "link": "\/uploads\/65392f9b52428\/3_1-1397x1397.jpg.webp",
+          "path": {
+            "full": "\/uploads\/65392f9b52428\/3_1-1397x1397.jpg.webp",
+            "middle": "\/uploads\/65392f9b52428\/3_1-1397x1397.jpg.webp",
+            "small": "\/uploads\/65392f9b52428\/3_1-1397x1397.jpg.webp"
+          },
+          "order": 5,
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "uuid": "7db020cc-c730-4909-83e9-d7c0a997e6ab",
+      "title": "Free delivery",
+      "type": "service",
+      "address": "service\/free-delivery",
+      "vendorCode": "",
+      "external_id": "",
+      "count": 1,
+      "price_type": "price",
+      "price": 0,
+      "price_calculated": 0,
+      "discount": 0,
+      "tax": 0,
+      "total": 0,
+      "total_calculated": 0,
+      "files": []
+    }
+  ],
+  "discount": 0,
+  "tax": 5379.8,
+  "total": 26899,
+  "total_calculated": 32278.8,
+  "status": {
+    "uuid": "6ce77fc1-c374-4156-a347-49f9d73731dd",
+    "type": "order_status",
+    "title": "In processing",
+    "value": [],
+    "order": 2,
+    "status": true
+  },
+  "payment": {
+    "uuid": "90878092-7fe7-4f96-99b0-cf64ff38d3aa",
+    "type": "payment",
+    "title": "via Tinkoff",
+    "value": {
+      "plugin": "TinkoffPaymentPlugin"
+    },
+    "order": 5,
+    "status": true
+  },
+  "date": "2024-02-16 14:31:52",
+  "external_id": "",
+  "export": "manual",
+  "system": "Заказ не был оплачен"
 }
 ```
