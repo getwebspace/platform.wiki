@@ -78,43 +78,85 @@
 <a name="catalog-category"><h2>Catalog Category</h2></a>
 ```json
 {
-    "uuid": "b5da2cd8-57d4-4edd-aeeb-7696eeab1334",
-    "parent": "00000000-0000-0000-0000-000000000000",
-    "title": "Cell Phones",
+  "uuid": "3ed4a8cb-4bca-466b-a24d-8a924b8c7be9",
+  "parent_uuid": "41656faa-5060-4453-a55c-2f6ba5824da5",
+  "parent": {
+    "uuid": "41656faa-5060-4453-a55c-2f6ba5824da5",
+    "parent_uuid": null,
+    "title": "iPhone",
+    "external_id": ""
+  },
+  "title": "iPhone 15 ",
+  "description": "",
+  "address": "iphone\/iphone-15",
+  "pagination": 10,
+  "children": true,
+  "hidden": false,
+  "order": 9,
+  "status": "work",
+  "sort": {
+    "by": "title",
+    "direction": "ASC"
+  },
+  "meta": {
+    "title": "",
     "description": "",
-    "address": "cell-phones",
-    "field1": "",
-    "field2": "",
-    "field3": "",
-    "product": {
-        "field_1": "Memory",
-        "field_2": "Color",
-        "field_3": "Screen",
-        "field_4": "",
-        "field_5": ""
+    "keywords": ""
+  },
+  "template": {
+    "category": "catalog.category.twig",
+    "product": "catalog.product.twig"
+  },
+  "external_id": "",
+  "export": "manual",
+  "system": "",
+  "attributes": [
+    {
+      "title": "Memory",
+      "type": "string",
+      "address": "memory",
+      "values": [
+        "128GB",
+        "256GB",
+        "512GB"
+      ]
     },
-    "pagination": 10,
-    "children": false,
-    "order": 1,
-    "status": "work",
-    "sort": {
-        "by": "title",
-        "direction": "ASC"
+    {
+      "title": "Version",
+      "type": "string",
+      "address": "version",
+      "values": [
+        "Global"
+      ]
     },
-    "meta": {
-        "title": "",
-        "description": "",
-        "keywords": ""
-    },
-    "template": {
-        "category": "catalog.category.twig",
-        "product": "catalog.product.twig"
-    },
-    "external_id": "",
-    "export": "manual",
-    "attributes": [],
-    "buf": null,
-    "files": []
+    {
+      "title": "Color",
+      "type": "string",
+      "address": "color",
+      "values": [
+        "Blue",
+        "Green",
+        "Midnight",
+        "PRODUCT RED",
+        "Pink",
+        "Starlight"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "name": "14_pro_pro_max_4-1397x1397.jpg.webp",
+      "size": 38146,
+      "link": "\/uploads\/653b957e38e66\/14_pro_pro_max_4-1397x1397.jpg.webp",
+      "path": {
+        "full": "\/uploads\/653b957e38e66\/14_pro_pro_max_4-1397x1397.jpg.webp",
+        "middle": "\/uploads\/653b957e38e66\/14_pro_pro_max_4-1397x1397.jpg.webp",
+        "small": "\/uploads\/653b957e38e66\/14_pro_pro_max_4-1397x1397.jpg.webp"
+      },
+      "order": 1,
+      "comment": ""
+    }
+  ]
 }
 ```
 
@@ -122,51 +164,215 @@
 
 ```json
 {
-    "uuid": "2056da95-caa2-4822-9b62-1fef9913d511",
-    "category": "b5da2cd8-57d4-4edd-aeeb-7696eeab1334",
-    "title": "Apple iPhone 13",
-    "type": "product",
-    "description": "<table><tbody><tr><td>Model Name<\/td>\r\n        <td>13<\/td><\/tr>\r\n    <tr><td>Wireless Carrier<\/td>\r\n        <td>Verizon<\/td><\/tr>\r\n    <tr><td>Brand<\/td>\r\n        <td>Apple<\/td><\/tr>\r\n    <tr><td>Memory Storage Capacity<\/td>\r\n        <td>128 GB<\/td><\/tr>\r\n    <tr><td>Color<\/td>\r\n        <td>Pink<\/td><\/tr>\r\n    <tr><td>Cellular Technology<\/td>\r\n        <td>5G<\/td><\/tr>\r\n    <tr><td>Included Components<\/td>\r\n        <td>Lightning to USB Cable, Adapter, IPhone<\/td><\/tr>\r\n    <tr><td>Screen Size<\/td>\r\n        <td>6.1 Inches<\/td><\/tr>\r\n    <tr><td>Manufacturer<\/td>\r\n        <td>Apple Computer<\/td><\/tr>\r\n    <tr><td>Other camera features<\/td>\r\n        <td>Front<\/td><\/tr><\/tbody><\/table>",
-    "extra": "<p>What's in the box<\/p>\r\n<li>Adapter<\/li>\r\n<li>Lightning to USB Cable<\/li>\r\n<li>iPhone<\/li>",
-    "address": "cell-phones\/iphone-13-pink-128",
-    "vendorcode": "B09LNPK9LZ",
-    "barcode": "",
-    "tax": 20,
-    "priceFirst": 650,
-    "price": 749.99,
-    "priceWholesale": 719.99,
-    "special": false,
-    "dimension": {
-        "width": 6,
-        "height": 7,
-        "length": 1
+  "uuid": "0103060a-c072-4b06-94d4-371501030dd2",
+  "category_uuid": "ae000aed-3a46-4dd7-beb5-d6934f9801fd",
+  "category": {
+    "uuid": "ae000aed-3a46-4dd7-beb5-d6934f9801fd",
+    "parent_uuid": "41656faa-5060-4453-a55c-2f6ba5824da5",
+    "parent": {
+      "uuid": "41656faa-5060-4453-a55c-2f6ba5824da5",
+      "parent_uuid": null,
+      "title": "iPhone",
+      "external_id": ""
     },
-    "volume": 140,
-    "unit": "gramm",
-    "stock": 15,
-    "field1": "128 GB",
-    "field2": "Pink",
-    "field3": "6.1 Inches",
-    "field4": "",
-    "field5": "",
-    "attributes": [],
-    "country": "USA",
-    "manufacturer": "Apple Computer",
-    "tags": [
-        ""
-    ],
-    "relation": [],
-    "related": [],
+    "title": "iPhone 13",
+    "description": "",
+    "address": "iphone\/iphone-13",
+    "pagination": 10,
+    "children": true,
+    "hidden": false,
     "order": 1,
     "status": "work",
-    "date": "2022-06-09 12:57:12",
+    "sort": {
+      "by": "title",
+      "direction": "ASC"
+    },
     "meta": {
-        "title": "",
-        "description": "",
-        "keywords": ""
+      "title": "",
+      "description": "",
+      "keywords": ""
+    },
+    "template": {
+      "category": "catalog.category.twig",
+      "product": "catalog.product.twig"
     },
     "external_id": "",
     "export": "manual",
-    "files": []
+    "system": "",
+    "attributes": [
+      {
+        "title": "Memory",
+        "type": "string",
+        "address": "memory",
+        "values": [
+          "128GB",
+          "256GB",
+          "512GB"
+        ]
+      },
+      {
+        "title": "Version",
+        "type": "string",
+        "address": "version",
+        "values": [
+          "Global"
+        ]
+      },
+      {
+        "title": "Color",
+        "type": "string",
+        "address": "color",
+        "values": [
+          "Blue",
+          "Green",
+          "Midnight",
+          "PRODUCT RED",
+          "Pink",
+          "Starlight"
+        ]
+      }
+    ],
+    "files": [
+      {
+        "name": "iphone-13-mini-select-2021_result.jpeg",
+        "size": 74803,
+        "link": "\/uploads\/653b96615c3b2\/iphone-13-mini-select-2021_result.jpeg",
+        "path": {
+          "full": "\/uploads\/653b96615c3b2\/iphone-13-mini-select-2021_result.jpeg",
+          "middle": "\/uploads\/653b96615c3b2\/iphone-13-mini-select-2021_result.jpeg",
+          "small": "\/uploads\/653b96615c3b2\/iphone-13-mini-select-2021_result.jpeg"
+        },
+        "order": 1,
+        "comment": ""
+      }
+    ]
+  },
+  "title": "Apple iPhone 13 128GB (Blue)",
+  "type": "product",
+  "description": "<p>Apple iPhone 13 is an amazing new product of 2021 It seems that what can be better than the flagship twelves, which are equipped with advanced technologies in the field of mobile development. Nevertheless, creators from Cupertino every time manage to surprise users with novelties with a particularly stylish design and innovative filling. You will fall in love with the hot Apple iPhone 13 at first sight. Elegant body features, new colors, an amazing display, cameras that can compete with the best photography equipment, powerful processors and a fast operating system. These are not just smartphones for a long time, but works of high-tech art.\r\n\r\n<\/p>",
+  "extra": "",
+  "address": "iphone\/iphone-13\/apple-iphone-13-128gb-blue",
+  "vendorcode": "",
+  "barcode": "",
+  "tax": 20,
+  "priceFirst": 0,
+  "price": 25599,
+  "priceWholesale": 0,
+  "priceWholesaleFrom": 0,
+  "discount": 0,
+  "special": false,
+  "dimension": {
+    "length": 14.5,
+    "width": 9,
+    "height": 8,
+    "weight": 300,
+    "length_class": "cm",
+    "weight_class": "g"
+  },
+  "quantity": 1,
+  "quantityMin": 1,
+  "stock": 0,
+  "attributes": [
+    {
+      "title": "Memory",
+      "type": "string",
+      "address": "memory",
+      "value": "128GB",
+      "count": 6
+    },
+    {
+      "title": "Version",
+      "type": "string",
+      "address": "version",
+      "value": "Global",
+      "count": 18
+    },
+    {
+      "title": "Color",
+      "type": "string",
+      "address": "color",
+      "value": "Blue",
+      "count": 3
+    }
+  ],
+  "country": "",
+  "manufacturer": "",
+  "tags": [
+    ""
+  ],
+  "related": [],
+  "relation": [],
+  "order": 1,
+  "status": "work",
+  "date": "2023-12-26 14:57:52",
+  "meta": {
+    "title": "",
+    "description": "",
+    "keywords": ""
+  },
+  "external_id": "",
+  "export": "manual",
+  "files": [
+    {
+      "name": "9_1-1397x1397.jpg.webp",
+      "size": 15660,
+      "link": "\/uploads\/65392f9b53f24\/9_1-1397x1397.jpg.webp",
+      "path": {
+        "full": "\/uploads\/65392f9b53f24\/9_1-1397x1397.jpg.webp",
+        "middle": "\/uploads\/65392f9b53f24\/9_1-1397x1397.jpg.webp",
+        "small": "\/uploads\/65392f9b53f24\/9_1-1397x1397.jpg.webp"
+      },
+      "order": 1,
+      "comment": ""
+    },
+    {
+      "name": "3_1-1397x1397.jpg.webp",
+      "size": 26576,
+      "link": "\/uploads\/65392f9b52428\/3_1-1397x1397.jpg.webp",
+      "path": {
+        "full": "\/uploads\/65392f9b52428\/3_1-1397x1397.jpg.webp",
+        "middle": "\/uploads\/65392f9b52428\/3_1-1397x1397.jpg.webp",
+        "small": "\/uploads\/65392f9b52428\/3_1-1397x1397.jpg.webp"
+      },
+      "order": 2,
+      "comment": ""
+    },
+    {
+      "name": "18_2-1397x1397.jpg.webp",
+      "size": 28634,
+      "link": "\/uploads\/65392f9b55a33\/18_2-1397x1397.jpg.webp",
+      "path": {
+        "full": "\/uploads\/65392f9b55a33\/18_2-1397x1397.jpg.webp",
+        "middle": "\/uploads\/65392f9b55a33\/18_2-1397x1397.jpg.webp",
+        "small": "\/uploads\/65392f9b55a33\/18_2-1397x1397.jpg.webp"
+      },
+      "order": 3,
+      "comment": ""
+    },
+    {
+      "name": "19_2-1397x1397.jpg_1.webp",
+      "size": 16844,
+      "link": "\/uploads\/65392f9b57ca5\/19_2-1397x1397.jpg_1.webp",
+      "path": {
+        "full": "\/uploads\/65392f9b57ca5\/19_2-1397x1397.jpg_1.webp",
+        "middle": "\/uploads\/65392f9b57ca5\/19_2-1397x1397.jpg_1.webp",
+        "small": "\/uploads\/65392f9b57ca5\/19_2-1397x1397.jpg_1.webp"
+      },
+      "order": 4,
+      "comment": ""
+    },
+    {
+      "name": "2021-09-14_21.47.39-1397x1397.jpg.webp",
+      "size": 18922,
+      "link": "\/uploads\/65392f9b5973e\/2021-09-14_21.47.39-1397x1397.jpg.webp",
+      "path": {
+        "full": "\/uploads\/65392f9b5973e\/2021-09-14_21.47.39-1397x1397.jpg.webp",
+        "middle": "\/uploads\/65392f9b5973e\/2021-09-14_21.47.39-1397x1397.jpg.webp",
+        "small": "\/uploads\/65392f9b5973e\/2021-09-14_21.47.39-1397x1397.jpg.webp"
+      },
+      "order": 5,
+      "comment": ""
+    }
+  ]
 }
 ```
