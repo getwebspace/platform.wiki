@@ -28,7 +28,7 @@ All types of plugins extend the capabilities of a `Common` type
 * `enableNavigationItem($params = [])` - add sidebar menu point
 * `map(array $params)` - add new controller
 
-**Payment** (is still in development)
+**Payment**
 * `getRedirectURL(Order $order)` - should return a link to the payment page for redirect after placing an order
 
 **Language**
