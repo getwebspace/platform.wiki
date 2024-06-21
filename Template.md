@@ -163,6 +163,7 @@ Additional templates containing narrow functionality to facilitate work.
 | [catalog.twig](mixin-catalog.twig)     | Catalog: categories, products and cart       |
 | [form.twig](mixin-form.twig)           | Bootstrap input field                        |
 | [img.twig](mixin-img.twig)             | Img HTML Tag Constructor (Lazy Load)         |
+| [picture.twig](mixin-picture.twig)     | Picture HTML Tag Constructor                 |
 | [recaptcha.twig](mixin-recaptcha.twig) | Recaptcha layer script for forms             |
 | [gallery.twig](mixin-gallery.twig)     | OwlCarousel with FancyBox gallery            |
 | [quiz.twig](mixin-quiz.twig)           | Quiz template                                |
