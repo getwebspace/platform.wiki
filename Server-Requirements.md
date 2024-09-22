@@ -6,18 +6,18 @@
 <a name="spec-docker"><h2>Server Requirements (Docker)</h2></a>
 
 * Linux: Ubuntu/Debian
-* RAM: 128MB+
-* HDD: 1GB+
+* RAM: 64MB+
+* HDD: 500MB+
 * Docker: +
 
 <a name="spec-manual"><h2>Server Requirements (Manual)</h2></a>
 
 * Web-server: Nginx
-* PHP: v8.2 (php8.2-cli php8.2-common php8.2-curl php8.2-gd php8.2-intl php8.2-mbstring php8.2-opcache php8.2-readline php8.2-soap php8.2-xml php8.2-yaml php8.2-zip)
+* PHP: v8.3 (php8.3-cli php8.3-common php8.3-curl php8.3-gd php8.3-intl php8.3-mbstring php8.3-opcache php8.3-readline php8.3-xml php8.3-zip)
 * Database: PDO-compliant (SQLite, MySQL/MariaDB, MSSQL)
 * Composer: +
 
-The detailed setting can be seen in the file [Dockerfile](https://github.com/0x12f/docker-service/blob/master/Dockerfile) container.
+The detailed setting can be seen in the file [Dockerfile](https://github.com/getwebspace/platform/blob/master/docker/Dockerfile) container.
 
 <a name="server-recommendation"><h2>Cloud servers</h2></a>
 
