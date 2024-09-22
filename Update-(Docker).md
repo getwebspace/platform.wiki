@@ -7,8 +7,8 @@ docker pull getwebspace/platform:latest
 
 3. Check write permissions:
 ```bash
-chmod -R 0755 plugin 
-chmod -R 0755 resource 
+chmod -R 0777 plugin 
+chmod -R 0777 resource 
 chmod -R 0777 theme 
 chmod -R 0777 var
 ```
