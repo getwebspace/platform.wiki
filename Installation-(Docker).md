@@ -30,29 +30,30 @@ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 
 **Debian**
 ```bash
-add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/debian $(lsb_release -cs) stable"
+sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/debian $(lsb_release -cs) stable"
 ```
 **Ubuntu**
 ```bash
-add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
+sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
 ```
 
 5. Update the package database again:
 ```bash
-apt update
+sudo apt update
 ```
 
 6. Install Docker and Docker Compose:
 ```bash
-apt install docker-ce docker-ce-cli docker-compose
+sudo apt install docker-ce docker-ce-cli docker-compose
 ```
 
 <a name="env"><h2>Environment variables</h2></a>
-`DEBUG` - debug mode;  
-`SIMPLE_PHONE_CHECK` - simplified phone check;  
-`DATABASE` - DSN connecting to the database;
+`DEBUG` - debug mode (boolean);  
+`TZ` - timezone offset (string);  
+`SIMPLE_PHONE_CHECK` - simplified phone check (boolean);  
+`DATABASE` - DSN connecting to the database (string);
 
-<a name="installing"><h2>Installing the engine</h2></a>
+<a name="installing"><h2>Installing the platform</h2></a>
 
 1. Clone the template repository:
 ```bash
@@ -68,7 +69,7 @@ chmod -R 0777 theme
 chmod -R 0777 var
 ```
 
-3. Start the container:
+3. Start the container manual:
 ```bash
 docker run --detach \
 --name mysite \
