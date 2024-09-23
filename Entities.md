@@ -8,46 +8,61 @@
 <a name="user"><h2>User</h2></a>
 ```json
 {
-  "uuid": "a79dc435-c746-48d1-8955-e342d4f29568",
-  "username": "alksily",
-  "email": "alksily@outlook.com",
-  "phone": "+79001112233",
-  "firstname": "Алексей",
-  "lastname": "Ильин",
-  "patronymic": "",
-  "name": {
-    "full": "Ильин Алексей",
-    "short": "И. Алексей"
-  },
-  "birthdate": "1991-09-30 00:00:00",
-  "gender": "Male",
-  "country": "Украина",
-  "city": "Львов",
-  "address": "пр. Свободы",
-  "postcode": "79000",
-  "additional": "test",
-  "allow_mail": true,
-  "company": {
-    "title": "WebSpace",
-    "position": ""
-  },
-  "legal": {
-    "code": "",
-    "number": ""
-  },
-  "website": "",
-  "source": "",
-  "language": "",
-  "status": "work",
-  "group": {
-    "uuid": "0615b112-b357-4a74-b5d6-aef0046838b7",
-    "title": "Administrators"
-  },
-  "register": "2023-10-06 11:30:39",
-  "change": "2024-02-22 14:43:44",
-  "files": [],
-  "avatar": "https:\/\/www.gravatar.com\/avatar\/800d70a4b567339c9ee0cbe27cd6f731?d=identicon&s=100",
-  "external_id": ""
+    "uuid": "a79dc435-c746-48d1-8955-e342d4f29568",
+    "group_uuid": "0615b112-b357-4a74-b5d6-aef0046838b7",
+    "username": "alksily",
+    "email": "alksily@outlook.com",
+    "phone": "+79001112233",
+    "password": "$argon2id$v=19$m=65536,t=4,p=1$Ui5FQzJpMUd5WjlMME5xeA$enn--..--Zwz8Pu7ahdq5TP9gsuWHaw",
+    "firstname": "Алексей",
+    "lastname": "Ильин",
+    "patronymic": "",
+    "birthdate": "1991-09-29T22:00:00.000000Z",
+    "gender": "Male",
+    "country": "Россия",
+    "city": "Москва",
+    "address": "ул. 1905 года",
+    "postcode": "111222",
+    "additional": "test",
+    "is_allow_mail": false,
+    "company": {
+        "title": "WebSpace",
+        "position": ""
+    },
+    "legal": {
+        "code": "",
+        "number": ""
+    },
+    "messenger": {
+        "skype": "",
+        "telegram": "",
+        "whatsapp": "",
+        "viber": "",
+        "facebook": "",
+        "instagram": "",
+        "signal": ""
+    },
+    "status": "work",
+    "register": "2023-10-06T08:30:39.000000Z",
+    "change": "2024-05-08T16:28:54.000000Z",
+    "website": "",
+    "source": "",
+    "auth_code": "",
+    "language": "",
+    "external_id": "",
+    "token": "[]",
+    "loyalty": [],
+    "name": {
+        "full": "Ильин Алексей",
+        "short": "И. Алексей"
+    },
+    "group": {
+        "uuid": "0615b112-b357-4a74-b5d6-aef0046838b7",
+        "title": "Administrators",
+        "description": ""
+    },
+    "avatar": "https://ui-avatars.com/api/?name=Ильин Алексей&size=64?background=0D8ABC&color=000000",
+    "files": []
 }
 ```
 
